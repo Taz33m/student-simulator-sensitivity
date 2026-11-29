@@ -1,0 +1,19 @@
+cohort_a,cohort_b,persistence,metric,tau,judge_vs_b,advantage,unique_a,unique_b
+Qwen2.5-3B,Qwen2.5-14B,1,post,,,,2,1
+Qwen2.5-3B,Phi-3 Mini,1,post,,,,2,1
+Qwen2.5-14B,Phi-3 Mini,1,post,,,,1,1
+Qwen2.5-3B,Qwen2.5-14B,0.5,post,,,,2,1
+Qwen2.5-3B,Phi-3 Mini,0.5,post,,,,2,1
+Qwen2.5-14B,Phi-3 Mini,0.5,post,,,,1,1
+Qwen2.5-3B,Qwen2.5-14B,0,post,,,,1,1
+Qwen2.5-3B,Phi-3 Mini,0,post,,,,1,1
+Qwen2.5-14B,Phi-3 Mini,0,post,,,,1,1
+Qwen2.5-3B,Qwen2.5-14B,1,integrated,-0.05598925109558543,-0.48245064067700766,0.4264613895814222,2,3
+Qwen2.5-3B,Phi-3 Mini,1,integrated,0.09090909090909091,-0.08703882797784893,0.17794791888693984,2,2
+Qwen2.5-14B,Phi-3 Mini,1,integrated,0.05598925109558543,-0.08703882797784893,0.14302807907343434,3,2
+Qwen2.5-3B,Qwen2.5-14B,1,far,,,,2,1
+Qwen2.5-3B,Phi-3 Mini,1,far,,,,2,1
+Qwen2.5-14B,Phi-3 Mini,1,far,,,,1,1
+Qwen2.5-3B,Qwen2.5-14B,1,probe,-0.10715994395536396,-0.2676516895156554,0.16049174556029142,5,6
+Qwen2.5-3B,Phi-3 Mini,1,probe,-0.22535238862626045,0.3752393871932282,-0.6005917758194886,5,3
+Qwen2.5-14B,Phi-3 Mini,1,probe,0.1967675871773127,0.3752393871932282,-0.17847180001591548,6,3

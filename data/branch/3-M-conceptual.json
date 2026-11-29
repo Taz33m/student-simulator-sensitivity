@@ -1,0 +1,17 @@
+{
+  "model": 3,
+  "card": "M",
+  "branch": "conceptual",
+  "live_seed": 239016114,
+  "check_seed": 1334462571,
+  "w2": {
+    "text": "I weighted: (10*6 + 5*15) / 15 = 8",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \">(90 + 9*12) / 15\", \"answer\": 10.6 }",
+    "stop": "stop",
+    "value": 10.6
+  },
+  "correct": 0
+}

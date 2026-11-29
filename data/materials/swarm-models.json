@@ -1,0 +1,13 @@
+{
+  "runtime": "llama.cpp b12849, 84250b88e",
+  "runtime_archive_sha256": "18f169094dfda0605d59c5952551acb3ea8fbf3925a8b029e2d00f6cff4148e0",
+  "models": [
+    {"internal_id":3,"name":"Qwen2.5-3B-Instruct","source":"local Ollama qwen2.5:3b","sha256":"5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6","card":"https://huggingface.co/Qwen/Qwen2.5-3B-Instruct"},
+    {"internal_id":14,"name":"Qwen2.5-14B-Instruct","source":"local Ollama qwen2.5:14b","sha256":"2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54","card":"https://huggingface.co/Qwen/Qwen2.5-14B-Instruct"},
+    {"internal_id":4,"name":"Phi-3 Mini 4K Instruct Q4_K_M","source":"microsoft/Phi-3-mini-4k-instruct-gguf a64113399c2f6b8ad3e11c394733a2ddadaa7f33","sha256":"8a83c7fb9049a9b2e92266fa7ad04933bb53aa1e85136b7b30f1b8000ff2edef","card":"https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf"}
+  ],
+  "temperature":0,"context_per_request":4096,"max_tokens":{"lesson_reply":90,"adaptive_tutor":160,"original_numeric_and_work":115,"repaired_numeric":40,"single_turn_judge":90},
+  "seed_convention":"Per-key generation seeds are the first four SHA-256 bytes of the pipe-separated UTF-8 fields interpreted unsigned big-endian, modulo 2147483647. Keys are live|card|slot, tutor|slot, check|card|item and exam|card|item. Judge uses 310. Retrieval draws use a distinct eight-byte prefix, given in the protocol.",
+  "prompt_templates":"Qwen retains a distinct system turn. The Phi release prepends system text to the first user content.",
+  "quantitative_tolerance":0.000001
+}

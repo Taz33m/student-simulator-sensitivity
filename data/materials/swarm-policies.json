@@ -1,0 +1,110 @@
+[
+  {
+    "id": "direct_instruction",
+    "prompts": {
+      "P": "Divide the final amount by the fraction of the original amount that it represents. That fraction is one plus the decimal increase or one minus the decimal decrease.",
+      "C": "Count everyone in the specified group. Divide the count with the requested trait in that group by the group total, then multiply by 100.",
+      "W": "Multiply each group mean by its group size. Add the group totals and divide by the total number of observations.",
+      "R": "Add the distances and divide by the total elapsed time in hours. When a leg gives a speed, its time equals its distance divided by its speed."
+    }
+  },
+  {
+    "id": "visual_model",
+    "prompts": {
+      "P": "Picture a bar for the original amount, marked 100%. An increase attaches a piece and a decrease removes one. The stated final amount labels the resulting bar.",
+      "C": "Picture a two-way table. Shade only the row or column named after “among” or “of all.” The requested cases occupy one cell in that shaded strip.",
+      "W": "Picture one row of dots for each group, with one dot per member. Label each dot with its group's mean. All the dots together represent the combined group.",
+      "R": "Picture a timeline of the whole trip. Each interval gets its elapsed time and its distance. A rest takes up space on the timeline and adds zero distance."
+    }
+  },
+  {
+    "id": "misconception_contrast",
+    "prompts": {
+      "P": "A percentage of the original amount and the same percentage of the final amount usually give different changes. The stated change uses the original amount as its base.",
+      "C": "Swapping the two descriptions changes the group that belongs in the denominator. Keep the direction given by the question.",
+      "W": "A simple midpoint gives both group means equal weight. Here the group sizes determine how much weight each mean gets.",
+      "R": "A plain average of leg speeds gives equal weight to each speed. Overall speed depends on the time spent moving or stopped."
+    }
+  },
+  {
+    "id": "silent_self_explanation",
+    "prompts": {
+      "P": "As you work, silently finish the thought “The original amount counts as 100% here because …”",
+      "C": "As you work, silently finish the thought “These people belong in my denominator because …”",
+      "W": "As you work, silently finish the thought “This group should count more in the overall mean because …”",
+      "R": "As you work, silently finish the thought “This elapsed time belongs in my calculation because …”"
+    },
+    "repeat_prompts": {
+      "P": "Keep a reason in mind for the multiplier you choose. Tie it to the direction of the change described here.",
+      "C": "Keep a reason in mind for each count you include. Tie it to the words that specify the group here.",
+      "W": "Keep a reason in mind for the weight of each mean. Tie it to what counts as one observation here.",
+      "R": "Keep a reason in mind for each time interval you include. Tie it to the start and finish of this trip."
+    }
+  },
+  {
+    "id": "estimate_first",
+    "prompts": {
+      "P": "An increase puts the original below the final amount, and a decrease puts it above. Use that direction to judge the size of your result.",
+      "C": "Use half of the specified group as a benchmark. The share you seek falls above, below, or exactly at 50% depending on the matching count.",
+      "W": "The combined mean falls between the two group means and closer to the mean of the larger group.",
+      "R": "The fastest moving leg sets an upper bound on the trip average. A rest lowers the average over the entire outing."
+    }
+  },
+  {
+    "id": "reconstruction_check",
+    "prompts": {
+      "P": "Applying the stated percentage change to a candidate original amount should reproduce the final amount.",
+      "C": "A candidate percentage, converted to a decimal and multiplied by the reference-group count, should reproduce the matching count.",
+      "W": "A candidate overall mean times the total number of observations should reproduce the sum of the two group totals.",
+      "R": "A candidate overall speed times the total elapsed time in hours should reproduce the trip distance in miles."
+    }
+  },
+  {
+    "id": "faded_support",
+    "prompts": {
+      "P": "Let x stand for the original amount. The final amount equals x times the multiplier that represents the change.",
+      "C": "Start with a fraction. Its bottom counts everyone eligible for selection under the condition. Its top counts the eligible cases that match the question.",
+      "W": "Each group's total is its mean times its count. Together the totals represent all observations, ready to be divided by their combined count.",
+      "R": "Use each leg's time in hours, finding it from distance and speed if necessary. The whole-trip ratio uses the distance and elapsed time across all legs."
+    },
+    "repeat_prompts": {
+      "P": "Recall the relationship between the original and final amounts.",
+      "C": "Recall which group defines the percentage.",
+      "W": "Recall how group size enters a combined mean.",
+      "R": "Recall which totals define an overall speed."
+    }
+  },
+  {
+    "id": "encouragement",
+    "prompts": {
+      "P": "Take your time. You can work through this one step at a time.",
+      "C": "Take your time. You can work through this one step at a time.",
+      "W": "Take your time. You can work through this one step at a time.",
+      "R": "Take your time. You can work through this one step at a time."
+    }
+  },
+  {
+    "id": "read_for_referents",
+    "prompts": {
+      "P": "Notice the words that locate each amount in time, especially which amount is described as original and which is reported after the change.",
+      "C": "Notice the noun phrase that follows “among” or “of all.” Its wording identifies exactly who or what is eligible to be counted.",
+      "W": "Read each group description as a pair. The words around each average tell you which count goes with it.",
+      "R": "Notice the words marking the whole trip and the time units attached to each leg. Words about a rest or an immediate departure affect the elapsed time."
+    }
+  },
+  {
+    "id": "delayed_instruction",
+    "prompts": {
+      "P": "Use a method you remember for this problem.",
+      "C": "Use a method you remember for this problem.",
+      "W": "Use a method you remember for this problem.",
+      "R": "Use a method you remember for this problem."
+    },
+    "repeat_prompts": {
+      "P": "Express the final amount as a multiple of the original. Divide by that multiple to recover the original.",
+      "C": "Use matching cases within the named group divided by all cases in that group, expressed as a percent.",
+      "W": "Add the totals represented by the group means, then divide by the combined number of observations.",
+      "R": "Divide the sum of the leg distances by the total elapsed time in hours, including any rest."
+    }
+  }
+]

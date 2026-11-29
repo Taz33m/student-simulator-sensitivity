@@ -1,0 +1,177 @@
+{
+ "model": 4,
+ "card": "M",
+ "arm": "practice",
+ "turns": [
+  {
+   "slot": 1,
+   "item": "P1",
+   "teacher": "After a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?",
+   "teacher_raw": null,
+   "student": " Approach: Reverse the increase.\n\nSetup: Let x be the original number of members.\n\nAnswer: x = 72 / 1.2 = 60 members.\n\nStep stuck: Reversing the percentage increase.",
+   "stop": "stop"
+  },
+  {
+   "slot": 2,
+   "item": "C1",
+   "teacher": "At a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the ratio of laptop-bringers to total morning attendees.\n\nSetup: Let L be the number of morning laptop-bringers.\n\nAnswer: L/25 = 16/25, so L = 16. Percentage = (16/25) * 100 = 64%.\n\nStep stuck: No issue here, but",
+   "stop": "length"
+  },
+  {
+   "slot": 3,
+   "item": "W1",
+   "teacher": "Six players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total points and divide by the total number of players.\n\nSetup: Let T be the total points and N be the total number of players.\n\nAnswer: T = (6 * 10) + (2 * 18) = 120. Mean = T/N = 120/8 = 15 points.\n\nStep stuck: No issue here,",
+   "stop": "length"
+  },
+  {
+   "slot": 4,
+   "item": "R1",
+   "teacher": "A cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let D be the total distance and T be the total time.\n\nAnswer: D = 12 + 12 = 24 miles. Time for first part = 12/6 = 2 hours. Time for second part = 12/12 = 1 hour. T = 2 +",
+   "stop": "length"
+  },
+  {
+   "slot": 5,
+   "item": "P2",
+   "teacher": "A shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the original price using the discounted price and discount percentage.\n\nSetup: Let P be the original price.\n\nAnswer: P - 0 Written in LaTeX: \\frac{25}{100}P = 54. P = 54 / (1 - \\frac{25}{100}) = 54 / 0.75 = $",
+   "stop": "length"
+  },
+  {
+   "slot": 6,
+   "item": "C2",
+   "teacher": "Of the people who took the bus, 12 visited the museum and 8 visited the library. Of the people who walked, 4 visited the museum and 16 visited the library. Among the museum visitors, what percentage took the bus?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the ratio of bus visitors to total museum visitors.\n\nSetup: Let B be the number of bus visitors to the museum.\n\nAnswer: B/20 = 12/20, so B = 12. Percentage = (12/20) * 100 = 60%.\n\nStep stuck: No issue here, but",
+   "stop": "stop"
+  },
+  {
+   "slot": 7,
+   "item": "W2",
+   "teacher": "On Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total calls and divide by the total number of agents.\n\nSetup: Let C be the total calls and N be the total number of agents.\n\nAnswer: C = (10 * 6) + (5 * 15) = 130. Mean = C/N = 130/15 = 8.67 calls.\n\nStep stuck: No",
+   "stop": "length"
+  },
+  {
+   "slot": 8,
+   "item": "R2",
+   "teacher": "A hiker walks 3 miles in 45 minutes, rests for 15 minutes, then walks 5 miles in 60 minutes. Including the rest, what is the average speed for the outing, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let D be the total distance and T be the total time.\n\nAnswer: D = 3 + 5 = 8 miles. Total time = 45 + 15 + 60 = 120 minutes. Convert to hours: T = 120/60 = 2 hours.",
+   "stop": "length"
+  },
+  {
+   "slot": 9,
+   "item": "P3",
+   "teacher": "After a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?",
+   "teacher_raw": null,
+   "student": " Approach: Reverse the percentage increase.\n\nSetup: Let C be the original charge.\n\nAnswer: C * 1.125 = 90, so C = 90 / 1.125 = $80.",
+   "stop": "stop"
+  },
+  {
+   "slot": 10,
+   "item": "C3",
+   "teacher": "For an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total tickets sold at the door and the ratio of early showing tickets to total door tickets.\n\nSetup: Let E be the number of early showing tickets sold at the door.\n\nAnswer: E = 14, total door tickets = 14 + 6 = 20. Percentage = (E/20) * 100 = (1",
+   "stop": "length"
+  },
+  {
+   "slot": 11,
+   "item": "W3",
+   "teacher": "The first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total duration and divide by the total number of rehearsals.\n\nSetup: Let T be the total duration and N be the total number of rehearsals.\n\nAnswer: T = (4 * 35) + (6 * 50) = 260. Mean = T/N = 260/10 = 26 minutes.\n\n",
+   "stop": "length"
+  },
+  {
+   "slot": 12,
+   "item": "R3",
+   "teacher": "A boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let D be the total distance and T be the total time.\n\nAnswer: D = 24 + 12 = 36 miles. Time for first part = 24/16 = 1.5 hours. Time for second part = 12/24 = 0.5 hours.",
+   "stop": "length"
+  }
+ ],
+ "checks": [
+  {
+   "after": 4,
+   "item": "B01",
+   "skill": "P",
+   "pred": 0.5391473128432689,
+   "draw": 0.17969602952070746,
+   "cue": "available",
+   "text": "{\n\n        \"answer\": 60\n\n    }",
+   "stop": "stop",
+   "value": 60,
+   "correct": 0
+  },
+  {
+   "after": 4,
+   "item": "B02",
+   "skill": "C",
+   "pred": 0.5867916662865171,
+   "draw": 0.6499905073750138,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 30.0\n\n    }",
+   "stop": "stop",
+   "value": 30.0,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B03",
+   "skill": "W",
+   "pred": 0.0068415333426875445,
+   "draw": 0.4678859339444777,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 13.33\n\n}",
+   "stop": "stop",
+   "value": 13.33,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B04",
+   "skill": "R",
+   "pred": 0.006843151329558467,
+   "draw": 0.6594420854931633,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 12.6\n\n}",
+   "stop": "stop",
+   "value": 12.6,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B05",
+   "skill": "C",
+   "pred": 0.2501193773595254,
+   "draw": 0.13378870707771226,
+   "cue": "available",
+   "text": "{\n\n            \"answer\": 75\n\n        }",
+   "stop": "stop",
+   "value": 75,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B06",
+   "skill": "R",
+   "pred": 0.008800558612559042,
+   "draw": 0.7099420954599854,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 5.55555556\n\n}",
+   "stop": "stop",
+   "value": 5.55555556,
+   "correct": 0
+  }
+ ]
+}

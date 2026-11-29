@@ -1,0 +1,29 @@
+{
+ "cohorts": [
+  {
+   "subset": "unseen Qwen arms",
+   "n": 108,
+   "positive": 30,
+   "base_brier": 0.128658426222001,
+   "history_brier": 0.12557013091986663
+  },
+  {
+   "subset": "all Phi arms",
+   "n": 234,
+   "positive": 3,
+   "base_brier": 0.10665492964586322,
+   "history_brier": 0.12660547233340128
+  },
+  {
+   "subset": "three unseen Phi arms",
+   "n": 54,
+   "positive": 1,
+   "base_brier": 0.1067624959289075,
+   "history_brier": 0.13291746543707064
+  }
+ ],
+ "practice_number_parse": [
+  1389,
+  1404
+ ]
+}

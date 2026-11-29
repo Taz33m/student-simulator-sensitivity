@@ -1,0 +1,206 @@
+{
+  "pre": [
+    {
+      "id": "A01",
+      "skill": "P",
+      "stem": "A shop sells a jacket for $48 after taking 20% off its original price. What was its original price in dollars?",
+      "key": 60,
+      "rationale": "The $48 sale price is 80% of the original price, so the original was 48 ÷ 0.80 = 60 dollars.",
+      "family": "Discounted sale price",
+      "difficulty": 2
+    },
+    {
+      "id": "A02",
+      "skill": "C",
+      "stem": "Twenty people at an event arrived by bus and 12 arrived by car. Eight of the bus riders carried a poster. What percentage of the bus riders carried a poster?",
+      "key": 40,
+      "rationale": "Eight of the 20 bus riders carried a poster, giving 8 ÷ 20 × 100 = 40%.",
+      "family": "Attribute within a named group",
+      "difficulty": 1
+    },
+    {
+      "id": "A03",
+      "skill": "W",
+      "stem": "One class of 10 students had a mean score of 70 points. Another class of 30 students had a mean score of 82 points on the same test. What was the mean score in points across all 40 students?",
+      "key": 79,
+      "rationale": "The classes earned 10 × 70 + 30 × 82 = 3,160 points among 40 students, for a mean of 79 points.",
+      "family": "Pooling class scores",
+      "difficulty": 2
+    },
+    {
+      "id": "A04",
+      "skill": "R",
+      "stem": "A cyclist travels 12 km in 30 minutes and then 18 km in 60 minutes. What is the cyclist’s average speed over both legs in km/h?",
+      "key": 20,
+      "rationale": "The cyclist travels 30 km in 1.5 hours, yielding 30 ÷ 1.5 = 20 km/h.",
+      "family": "Distances and durations given",
+      "difficulty": 2
+    },
+    {
+      "id": "A05",
+      "skill": "W",
+      "stem": "A crate contains eight apples averaging 150 g each. Another crate contains 12 apples averaging 160 g each. What is the mean mass in grams of all the apples together?",
+      "key": 156,
+      "rationale": "The 20 apples weigh 8 × 150 + 12 × 160 = 3,120 g in total, so the mean is 156 g.",
+      "family": "Pooling object masses",
+      "difficulty": 2
+    },
+    {
+      "id": "A06",
+      "skill": "P",
+      "stem": "After membership rose by 10%, a club had 132 members. How many members did it have immediately before the increase?",
+      "key": 120,
+      "rationale": "The new membership is 110% of the old membership, giving 132 ÷ 1.10 = 120 members.",
+      "family": "Headcount after growth",
+      "difficulty": 2
+    },
+    {
+      "id": "A07",
+      "skill": "R",
+      "stem": "A rider covers 24 km at 12 km/h and another 24 km at 24 km/h, with no stop between legs. What is the average speed for the full ride in km/h?",
+      "key": 16,
+      "rationale": "The legs take two hours and one hour, giving 48 km ÷ 3 hours = 16 km/h.",
+      "family": "Equal distances at specified speeds",
+      "difficulty": 3
+    },
+    {
+      "id": "A08",
+      "skill": "C",
+      "stem": "A box contains 15 red counters and 25 blue counters. Nine red counters and three blue counters have stripes. Among the striped counters, what percentage are red?",
+      "key": 75,
+      "rationale": "Nine of the 9 + 3 = 12 striped counters are red, giving 75%.",
+      "family": "Pooling counts for a selected attribute",
+      "difficulty": 2
+    }
+  ],
+  "checks": [
+    {
+      "id": "B01",
+      "skill": "P",
+      "stem": "Adding packing material increased a parcel’s weight by 12.5%. The packed parcel weighs 72 kg. What did the parcel weigh in kilograms immediately before the packing material was added?",
+      "key": 64,
+      "rationale": "The final weight is nine eighths of the original, so the original is 72 × 8 ÷ 9 = 64 kg.",
+      "family": "Weight after a fractional increase",
+      "difficulty": 3
+    },
+    {
+      "id": "B02",
+      "skill": "C",
+      "stem": "At a fair, 45 stalls were indoors and 20 were outdoors. Nine indoor stalls and six outdoor stalls sold plants. Among the stalls that sold plants, what percentage were outdoors?",
+      "key": 40,
+      "rationale": "Six of the 9 + 6 = 15 plant stalls were outdoors, giving 40%.",
+      "family": "Filtering stalls by merchandise",
+      "difficulty": 2
+    },
+    {
+      "id": "B03",
+      "skill": "W",
+      "stem": "The first six volunteers packed 90 kits between them. The next nine volunteers packed an average of 12 kits each. What was the mean number of kits packed per volunteer across both groups?",
+      "key": 13.2,
+      "rationale": "The 15 volunteers packed 90 + 9 × 12 = 198 kits, for a mean of 13.2 kits each.",
+      "family": "One group total and one group mean",
+      "difficulty": 3
+    },
+    {
+      "id": "B04",
+      "skill": "R",
+      "stem": "A courier cycles 8 km at 16 km/h, then 9 km at 12 km/h. There are no stops. What is the average speed for the trip in km/h?",
+      "key": 13.6,
+      "rationale": "The courier covers 17 km in 8 ÷ 16 + 9 ÷ 12 = 1.25 hours, giving 13.6 km/h.",
+      "family": "Unequal distances at specified speeds",
+      "difficulty": 3
+    },
+    {
+      "id": "B05",
+      "skill": "C",
+      "stem": "Of 80 loaves baked, 20 were rye. Among the other 60 loaves, 45 were sliced. What percentage of the loaves that were not rye were left unsliced?",
+      "key": 25,
+      "rationale": "Of the 60 loaves that were not rye, 60 − 45 = 15 were unsliced, giving 25%.",
+      "family": "Complement within an identified subgroup",
+      "difficulty": 2
+    },
+    {
+      "id": "B06",
+      "skill": "R",
+      "stem": "A maintenance cart travels 150 metres in its first 90 seconds. It then runs at 5 m/s for another 30 seconds. What is its average speed in m/s during the entire run?",
+      "key": 2.5,
+      "rationale": "The cart covers 150 + 5 × 30 = 300 metres in 120 seconds, giving 2.5 m/s.",
+      "family": "Distance given for one leg and calculated for the next",
+      "difficulty": 3
+    }
+  ],
+  "post": [
+    {
+      "id": "D01",
+      "skill": "C",
+      "stem": "An observatory logged 50 clear-sky sessions and 36 cloudy sessions. Of these, 38 clear-sky sessions and 16 cloudy sessions yielded a usable image. Of the sessions that failed to yield a usable image, what percentage had cloudy skies?",
+      "key": 62.5,
+      "rationale": "There were 50 − 38 = 12 clear failures and 36 − 16 = 20 cloudy failures, so 20 of 32 failures, or 62.5%, had cloudy skies.",
+      "family": "Reconstructing two missing failure counts",
+      "difficulty": 4
+    },
+    {
+      "id": "D02",
+      "skill": "R",
+      "stem": "A survey vessel covers 8 km from buoy A to B, waits at B, then covers 10 km to C. It leaves A at 09:10 and reaches C at 10:40 the same morning. What is its average speed in km/h from departure to arrival, including the wait?",
+      "key": 12,
+      "rationale": "The 90 minutes from departure to arrival cover the wait and both legs, giving 18 km ÷ 1.5 hours = 12 km/h.",
+      "family": "Clock endpoints and a stationary interval",
+      "difficulty": 2
+    },
+    {
+      "id": "D03",
+      "skill": "P",
+      "stem": "A seed bank recorded 84 more seed samples this year than last year. That increase amounted to 12% of last year’s count. How many seed samples did the seed bank record last year?",
+      "key": 700,
+      "rationale": "An increase of 84 represents 0.12 times the original count, giving 84 ÷ 0.12 = 700 seed samples.",
+      "family": "Absolute increase and relative increase",
+      "difficulty": 3
+    },
+    {
+      "id": "D04",
+      "skill": "W",
+      "stem": "An archive has three small batches of files. Each small batch contains four files averaging nine pages per file. A fourth batch has 20 files averaging five pages per file. What is the mean page count across all the files?",
+      "key": 6.5,
+      "rationale": "The 3 × 4 + 20 = 32 files contain 3 × 4 × 9 + 20 × 5 = 208 pages, giving 6.5 pages per file.",
+      "family": "Nested batch counts",
+      "difficulty": 3
+    },
+    {
+      "id": "D05",
+      "skill": "R",
+      "stem": "A robot moves along a straight track marked in metres. It goes directly from the 5 m mark to the 35 m mark in 10 seconds, then directly back to the 15 m mark in 15 seconds. What is its average speed over the full run in m/s?",
+      "key": 2,
+      "rationale": "The robot travels 30 m outward and 20 m back, giving 50 m ÷ 25 seconds = 2 m/s.",
+      "family": "Distance reconstructed from reversing positions",
+      "difficulty": 3
+    },
+    {
+      "id": "D06",
+      "skill": "P",
+      "stem": "A gauge mark is 96 cm above the bottom of a tank. After draining, the water surface lies 18 cm below the mark. Draining reduced the depth by 25% of its starting value. What was the water depth in centimetres immediately before draining?",
+      "key": 104,
+      "rationale": "The ending depth of 96 − 18 = 78 cm is 75% of the starting depth, giving 78 ÷ 0.75 = 104 cm.",
+      "family": "Reconstructing an endpoint from a gauge offset",
+      "difficulty": 3
+    },
+    {
+      "id": "D07",
+      "skill": "W",
+      "stem": "A weather recorder stores one temperature reading per minute. During a 30-minute run, the readings in the first 10 minutes averaged 17 °C. The readings in the remaining minutes averaged 23 °C. What was the mean temperature in °C across the full run?",
+      "key": 21,
+      "rationale": "The recorder took 10 and 20 readings in the two periods, so the mean is (10 × 17 + 20 × 23) ÷ 30 = 21 °C.",
+      "family": "Observation counts inferred from a sampling schedule",
+      "difficulty": 3
+    },
+    {
+      "id": "D08",
+      "skill": "C",
+      "stem": "A dispatch log records 50 alarms. Pumps produced 60% of the alarms and gates produced the rest. One fifth of the pump alarms and half of the gate alarms required a site visit. Of all alarms that required a visit, what percentage came from pumps?",
+      "key": 37.5,
+      "rationale": "Of the 30 pump and 20 gate alarms, 6 and 10 required visits respectively, so 6 of the 16 alarms requiring a visit came from pumps, giving 37.5%.",
+      "family": "Reconstructing a reference set from conditional rates",
+      "difficulty": 5
+    }
+  ]
+}

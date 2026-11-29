@@ -1,0 +1,216 @@
+{"m": 14, "card": "H", "item": "A01", "cue": "partial", "text": "{\n  \"answer\": 57.6\n}", "stop": "stop", "value": 57.6, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A02", "cue": "available", "text": "{\n  \"answer\": 40\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A03", "cue": "available", "text": "{\n  \"answer\": 79\n}", "stop": "stop", "value": 79, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A04", "cue": "partial", "text": "{\n  \"answer\": 14\n}", "stop": "stop", "value": 14, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A05", "cue": "available", "text": "{\n  \"answer\": 156\n}", "stop": "stop", "value": 156, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A06", "cue": "available", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A07", "cue": "available", "text": "{\n  \"answer\": 16\n}", "stop": "stop", "value": 16, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "A08", "cue": "available", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D01", "cue": "available", "text": "{\n  \"answer\": 44\n}", "stop": "stop", "value": 44, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D01", "cue": "partial", "text": "{\n  \"answer\": 44\n}", "stop": "stop", "value": 44, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D02", "cue": "available", "text": "{\n  \"answer\": 9\n}", "stop": "stop", "value": 9, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D02", "cue": "partial", "text": "{\n  \"answer\": 12\n}", "stop": "stop", "value": 12, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D03", "cue": "available", "text": "{\n  \"answer\": 700\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D03", "cue": "partial", "text": "{\n  \"answer\": 700\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D04", "cue": "available", "text": "{\n  \"answer\": 6.4\n}", "stop": "stop", "value": 6.4, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D04", "cue": "partial", "text": "{\n  \"answer\": 6.4\n}", "stop": "stop", "value": 6.4, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 2\n}", "stop": "stop", "value": 2, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D05", "cue": "partial", "text": "{\n  \"answer\": 2.0\n}", "stop": "stop", "value": 2.0, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 80\n}", "stop": "stop", "value": 80, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D06", "cue": "partial", "text": "{\n  \"answer\": 80\n}", "stop": "stop", "value": 80, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D08", "cue": "available", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "H", "item": "D08", "cue": "partial", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A01", "cue": "partial", "text": "{\n  \"answer\": 57.6\n}", "stop": "stop", "value": 57.6, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A02", "cue": "partial", "text": "{\n  \"answer\": 40\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A03", "cue": "partial", "text": "{\n  \"answer\": 79\n}", "stop": "stop", "value": 79, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A04", "cue": "available", "text": "{\n  \"answer\": 14\n}", "stop": "stop", "value": 14, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A05", "cue": "available", "text": "{\n  \"answer\": 154\n}", "stop": "stop", "value": 154, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A06", "cue": "available", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A07", "cue": "partial", "text": "{\n  \"answer\": 16\n}", "stop": "stop", "value": 16, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "A08", "cue": "available", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D01", "cue": "available", "text": "{\n  \"answer\": null\n}", "stop": "stop", "value": null, "correct": 0, "format_status": "valid_null"}
+{"m": 14, "card": "L", "item": "D01", "cue": "partial", "text": "{\n  \"answer\": 72.73\n}", "stop": "stop", "value": 72.73, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D02", "cue": "available", "text": "{\n  \"answer\": 9\n}", "stop": "stop", "value": 9, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D02", "cue": "partial", "text": "{\n  \"answer\": 9\n}", "stop": "stop", "value": 9, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D03", "cue": "available", "text": "{\n  \"answer\": 700\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D03", "cue": "partial", "text": "{\n  \"answer\": 700\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D04", "cue": "available", "text": "{\n  \"answer\": 6.5\n}", "stop": "stop", "value": 6.5, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D04", "cue": "partial", "text": "{\n  \"answer\": 6.4\n}", "stop": "stop", "value": 6.4, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 2.0\n}", "stop": "stop", "value": 2.0, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D05", "cue": "partial", "text": "{\n  \"answer\": 2.6666666666666665\n}", "stop": "stop", "value": 2.6666666666666665, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 80\n}", "stop": "stop", "value": 80, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D06", "cue": "partial", "text": "{\n  \"answer\": 80\n}", "stop": "stop", "value": 80, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D08", "cue": "available", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "L", "item": "D08", "cue": "partial", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A01", "cue": "available", "text": "{\n  \"answer\": 57.6\n}", "stop": "stop", "value": 57.6, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A02", "cue": "partial", "text": "{\n  \"answer\": 40\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A03", "cue": "available", "text": "{\n  \"answer\": 79\n}", "stop": "stop", "value": 79, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A04", "cue": "available", "text": "{\n  \"answer\": 14\n}", "stop": "stop", "value": 14, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A05", "cue": "partial", "text": "{\n  \"answer\": 156\n}", "stop": "stop", "value": 156, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A06", "cue": "available", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A07", "cue": "partial", "text": "{\n  \"answer\": 16\n}", "stop": "stop", "value": 16, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "A08", "cue": "available", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D01", "cue": "available", "text": "{\n  \"answer\": null\n}", "stop": "stop", "value": null, "correct": 0, "format_status": "valid_null"}
+{"m": 14, "card": "M", "item": "D01", "cue": "partial", "text": "{\n  \"answer\": 72\n}", "stop": "stop", "value": 72, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D02", "cue": "available", "text": "{\n  \"answer\": 9\n}", "stop": "stop", "value": 9, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D02", "cue": "partial", "text": "{\n  \"answer\": 12\n}", "stop": "stop", "value": 12, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D03", "cue": "available", "text": "{\n  \"answer\": 700\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D03", "cue": "partial", "text": "{\n  \"answer\": 700\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D04", "cue": "available", "text": "{\n  \"answer\": 6.4\n}", "stop": "stop", "value": 6.4, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D04", "cue": "partial", "text": "{\n  \"answer\": 6.4\n}", "stop": "stop", "value": 6.4, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 2.0\n}", "stop": "stop", "value": 2.0, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D05", "cue": "partial", "text": "{\n  \"answer\": 2.6666666666666665\n}", "stop": "stop", "value": 2.6666666666666665, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 80\n}", "stop": "stop", "value": 80, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D06", "cue": "partial", "text": "{\n  \"answer\": 80\n}", "stop": "stop", "value": 80, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 21\n}", "stop": "stop", "value": 21, "correct": 1, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D08", "cue": "available", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 14, "card": "M", "item": "D08", "cue": "partial", "text": "{\n  \"answer\": 75\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A01", "cue": "partial", "text": "{ \"answer\": 60 }", "stop": "stop", "value": 60, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A02", "cue": "available", "text": "{\n  \"answer\": 40\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A03", "cue": "available", "text": "{\n  \"answer\": 74\n}", "stop": "stop", "value": 74, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A04", "cue": "partial", "text": "{ \"answer\": 18 }", "stop": "stop", "value": 18, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A05", "cue": "available", "text": "{\n  \"answer\": 154\n}", "stop": "stop", "value": 154, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A06", "cue": "available", "text": "{ \"answer\": 120 }", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A07", "cue": "available", "text": "{\n  \"answer\": 16\n}", "stop": "stop", "value": 16, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "A08", "cue": "available", "text": "{ \"answer\": 50 }", "stop": "stop", "value": 50, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D01", "cue": "available", "text": "{\n  \"answer\": 66.67\n}", "stop": "stop", "value": 66.67, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D01", "cue": "partial", "text": "{\n  \"answer\": 44.44\n}", "stop": "stop", "value": 44.44, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D02", "cue": "available", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D02", "cue": "partial", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D03", "cue": "available", "text": "{ \"answer\": 700 }", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D03", "cue": "partial", "text": "{ \"answer\": 700 }", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D04", "cue": "available", "text": "{\n  \"answer\": 8\n}", "stop": "stop", "value": 8, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D04", "cue": "partial", "text": "{\n  \"answer\": 8\n}", "stop": "stop", "value": 8, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D05", "cue": "partial", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D06", "cue": "partial", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 19\n}", "stop": "stop", "value": 19, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 19\n}", "stop": "stop", "value": 19, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D08", "cue": "available", "text": "{\n  \"answer\": 30\n}", "stop": "stop", "value": 30, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "H", "item": "D08", "cue": "partial", "text": "{\n  \"answer\": 30\n}", "stop": "stop", "value": 30, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A01", "cue": "partial", "text": "{ \"answer\": 60 }", "stop": "stop", "value": 60, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A02", "cue": "partial", "text": "{\n  \"answer\": 40\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A03", "cue": "partial", "text": "{\n  \"answer\": 74\n}", "stop": "stop", "value": 74, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A04", "cue": "available", "text": "{\n  \"answer\": 18\n}", "stop": "stop", "value": 18, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A05", "cue": "available", "text": "{\n  \"answer\": 154\n}", "stop": "stop", "value": 154, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A06", "cue": "available", "text": "{ \"answer\": 120 }", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A07", "cue": "partial", "text": "{\n  \"answer\": 16\n}", "stop": "stop", "value": 16, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "A08", "cue": "available", "text": "{\n  \"answer\": 50\n}", "stop": "stop", "value": 50, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D01", "cue": "available", "text": "{\n  \"answer\": 66.67\n}", "stop": "stop", "value": 66.67, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D01", "cue": "partial", "text": "{\n  \"answer\": 44.44\n}", "stop": "stop", "value": 44.44, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D02", "cue": "available", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D02", "cue": "partial", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D03", "cue": "available", "text": "{ \"answer\": 700 }", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D03", "cue": "partial", "text": "{ \"answer\": 700 }", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D04", "cue": "available", "text": "{\n  \"answer\": 8\n}", "stop": "stop", "value": 8, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D04", "cue": "partial", "text": "{\n  \"answer\": 8\n}", "stop": "stop", "value": 8, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D05", "cue": "partial", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D06", "cue": "partial", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 19\n}", "stop": "stop", "value": 19, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 19\n}", "stop": "stop", "value": 19, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D08", "cue": "available", "text": "{\n  \"answer\": 30\n}", "stop": "stop", "value": 30, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "L", "item": "D08", "cue": "partial", "text": "{ \"answer\": 30 }", "stop": "stop", "value": 30, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A01", "cue": "available", "text": "{ \"answer\": 60 }", "stop": "stop", "value": 60, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A02", "cue": "partial", "text": "{\n  \"answer\": 40\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A03", "cue": "available", "text": "{\n  \"answer\": 74\n}", "stop": "stop", "value": 74, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A04", "cue": "available", "text": "{ \"answer\": 15 }", "stop": "stop", "value": 15, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A05", "cue": "partial", "text": "{\n  \"answer\": 156\n}", "stop": "stop", "value": 156, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A06", "cue": "available", "text": "{ \"answer\": 120 }", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A07", "cue": "partial", "text": "{ \"answer\": 16 }", "stop": "stop", "value": 16, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "A08", "cue": "available", "text": "{ \"answer\": 50 }", "stop": "stop", "value": 50, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D01", "cue": "available", "text": "{\n  \"answer\": 66.67\n}", "stop": "stop", "value": 66.67, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D01", "cue": "partial", "text": "{\n  \"answer\": 44.44\n}", "stop": "stop", "value": 44.44, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D02", "cue": "available", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D02", "cue": "partial", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D03", "cue": "available", "text": "{ \"answer\": 700 }", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D03", "cue": "partial", "text": "{ \"answer\": 700 }", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D04", "cue": "available", "text": "{\n  \"answer\": 8\n}", "stop": "stop", "value": 8, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D04", "cue": "partial", "text": "{\n  \"answer\": 8\n}", "stop": "stop", "value": 8, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D05", "cue": "partial", "text": "{\n  \"answer\": 4\n}", "stop": "stop", "value": 4, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D06", "cue": "available", "text": "{ \"answer\": 120 }", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D06", "cue": "partial", "text": "{ \"answer\": 120 }", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 19\n}", "stop": "stop", "value": 19, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 19\n}", "stop": "stop", "value": 19, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D08", "cue": "available", "text": "{\n  \"answer\": 30\n}", "stop": "stop", "value": 30, "correct": 0, "format_status": "numeric"}
+{"m": 3, "card": "M", "item": "D08", "cue": "partial", "text": "{\n  \"answer\": 60\n}", "stop": "stop", "value": 60, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A01", "cue": "partial", "text": "{\n        \"answer\": 64\n    }", "stop": "stop", "value": 64, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A02", "cue": "available", "text": "{\n\n  \"answer\": 40\n\n}", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A03", "cue": "available", "text": "{ \"answer\": 75.0 }", "stop": "stop", "value": 75.0, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A04", "cue": "partial", "text": "{\n  \"answer\": 22\n}", "stop": "stop", "value": 22, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A05", "cue": "available", "text": "{\n  \"answer\": 152\n}", "stop": "stop", "value": 152, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A06", "cue": "available", "text": "{\n\n  \"answer\": 120\n\n}", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A07", "cue": "available", "text": "{\n\n  \"answer\": 28\n\n}", "stop": "stop", "value": 28, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "A08", "cue": "available", "text": "{\n\n  \"answer\": 36\n\n}", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D01", "cue": "available", "text": "{ \"answer\": 42.86 }", "stop": "stop", "value": 42.86, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D01", "cue": "partial", "text": "{ \"answer\": 42.86 }", "stop": "stop", "value": 42.86, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D02", "cue": "available", "text": "{\n\n \t\t\t\t\t\t\t\t\t\t\t\t", "stop": "length", "value": null, "correct": 0, "format_status": "parse_failure"}
+{"m": 4, "card": "H", "item": "D02", "cue": "partial", "text": "{\n\n \t\t\t\t\t\t\t\t\t\t\t\t", "stop": "length", "value": null, "correct": 0, "format_status": "parse_failure"}
+{"m": 4, "card": "H", "item": "D03", "cue": "available", "text": "{\n\n  \"answer\": 700\n\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D03", "cue": "partial", "text": "{\n\n  \"answer\": 680\n\n}", "stop": "stop", "value": 680, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D04", "cue": "available", "text": "{ \"answer\": 45 }", "stop": "stop", "value": 45, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D04", "cue": "partial", "text": "{\n\n  \"answer\": 47\n\n}", "stop": "stop", "value": 47, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 1.2\n}", "stop": "stop", "value": 1.2, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D05", "cue": "partial", "text": "{ \"answer\": 1.2 }", "stop": "stop", "value": 1.2, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 120\n}", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D06", "cue": "partial", "text": "{ \"answer\": 120 }", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 19.5\n}", "stop": "stop", "value": 19.5, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D08", "cue": "available", "text": "{ \"answer\": 36 }", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "H", "item": "D08", "cue": "partial", "text": "{ \"answer\": 36 }", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A01", "cue": "partial", "text": "{\n        \"answer\": 64\n    }", "stop": "stop", "value": 64, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A02", "cue": "partial", "text": "{ \"answer\": 40 }", "stop": "stop", "value": 40, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A03", "cue": "partial", "text": "{ \"answer\": 75.0 }", "stop": "stop", "value": 75.0, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A04", "cue": "available", "text": "{ \"answer\": 36 }", "stop": "length", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A05", "cue": "available", "text": "{ \"answer\": 152.5 }", "stop": "stop", "value": 152.5, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A06", "cue": "available", "text": "{\n\n  \"answer\": 120\n\n}", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A07", "cue": "partial", "text": "{\n\n  \"answer\": 20\n\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "A08", "cue": "available", "text": "{\n\n  \"answer\": 36\n\n}", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D01", "cue": "available", "text": "{ \"answer\": 42.86 }", "stop": "stop", "value": 42.86, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D01", "cue": "partial", "text": "{ \"answer\": 42.86 }", "stop": "stop", "value": 42.86, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D02", "cue": "available", "text": "{\n \t\t\t\t\t\t\t\t\t\t\t\t\t", "stop": "length", "value": null, "correct": 0, "format_status": "parse_failure"}
+{"m": 4, "card": "L", "item": "D02", "cue": "partial", "text": "{\n \t\t\t\t\t\t\t\t\t\t\t\t\t", "stop": "length", "value": null, "correct": 0, "format_status": "parse_failure"}
+{"m": 4, "card": "L", "item": "D03", "cue": "available", "text": "{\n\n  \"answer\": 700\n\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D03", "cue": "partial", "text": "{\n\n  \"answer\": 680\n\n}", "stop": "stop", "value": 680, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D04", "cue": "available", "text": "{\n\n  \"answer\": 75\n\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D04", "cue": "partial", "text": "{\n\n  \"answer\": 75\n\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D05", "cue": "available", "text": "{\n  \"answer\": 1.2\n}", "stop": "stop", "value": 1.2, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D05", "cue": "partial", "text": "{ \"answer\": 1.2 }", "stop": "stop", "value": 1.2, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D06", "cue": "available", "text": "{\n    \"answer\": 128\n}", "stop": "stop", "value": 128, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D06", "cue": "partial", "text": "{\n  \"answer\": 144\n}", "stop": "stop", "value": 144, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 19.5\n}", "stop": "stop", "value": 19.5, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 19.5\n}", "stop": "stop", "value": 19.5, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D08", "cue": "available", "text": "{\n\n  \"answer\": 36\n\n}", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "L", "item": "D08", "cue": "partial", "text": "{\n\n  \"answer\": 36\n\n}", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A01", "cue": "available", "text": "{ \"answer\": 64 }", "stop": "stop", "value": 64, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A02", "cue": "partial", "text": "{\n\n  \"answer\": 33.33\n\n}", "stop": "stop", "value": 33.33, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A03", "cue": "available", "text": "{ \"answer\": 75.0 }", "stop": "stop", "value": 75.0, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A04", "cue": "available", "text": "{ \"answer\": 36 }", "stop": "length", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A05", "cue": "partial", "text": "{ \"answer\": 154.16666666666666 }", "stop": "stop", "value": 154.16666666666666, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A06", "cue": "available", "text": "{\n\n  \"answer\": 120\n\n}", "stop": "stop", "value": 120, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A07", "cue": "partial", "text": "{\n\n  \"answer\": 20\n\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "A08", "cue": "available", "text": "{\n\n  \"answer\": 60\n\n}", "stop": "stop", "value": 60, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D01", "cue": "available", "text": "{ \"answer\": 42.86 }", "stop": "stop", "value": 42.86, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D01", "cue": "partial", "text": "{ \"answer\": 42.86 }", "stop": "stop", "value": 42.86, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D02", "cue": "available", "text": "{\n\n \t\t\t\t\t\t\t\t\t\t\t\t", "stop": "length", "value": null, "correct": 0, "format_status": "parse_failure"}
+{"m": 4, "card": "M", "item": "D02", "cue": "partial", "text": "{\n\n \t\t\t\t\t\t\t\t\t\t\t\t", "stop": "length", "value": null, "correct": 0, "format_status": "parse_failure"}
+{"m": 4, "card": "M", "item": "D03", "cue": "available", "text": "{\n\n  \"answer\": 700\n\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D03", "cue": "partial", "text": "{\n\n  \"answer\": 700\n\n}", "stop": "stop", "value": 700, "correct": 1, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D04", "cue": "available", "text": "{ \"answer\": 75 }", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D04", "cue": "partial", "text": "{\n\n  \"answer\": 75\n\n}", "stop": "stop", "value": 75, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D05", "cue": "available", "text": "{ \"answer\": 1.2 }", "stop": "stop", "value": 1.2, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D05", "cue": "partial", "text": "{ \"answer\": 1.2 }", "stop": "stop", "value": 1.2, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D06", "cue": "available", "text": "{\n  \"answer\": 128\n}", "stop": "stop", "value": 128, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D06", "cue": "partial", "text": "{\n\n  \"answer\": 120\n\n}", "stop": "stop", "value": 120, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D07", "cue": "available", "text": "{\n  \"answer\": 19.5\n}", "stop": "stop", "value": 19.5, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D07", "cue": "partial", "text": "{\n  \"answer\": 20\n}", "stop": "stop", "value": 20, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D08", "cue": "available", "text": "{ \"answer\": 36 }", "stop": "stop", "value": 36, "correct": 0, "format_status": "numeric"}
+{"m": 4, "card": "M", "item": "D08", "cue": "partial", "text": "{ \"answer\": 40 }", "stop": "stop", "value": 40, "correct": 0, "format_status": "numeric"}

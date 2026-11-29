@@ -1,0 +1,17 @@
+{
+  "model": 3,
+  "card": "L",
+  "branch": "conceptual",
+  "live_seed": 714359110,
+  "check_seed": 831696439,
+  "w2": {
+    "text": "I averaged 6 and 15, got 10.5. Weighted by agents, I multiply 10*6+5*15.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"90 + 9*12 = 180 kits, 180/15 = 12 kits per volunteer\", \"answer\": 12 }",
+    "stop": "stop",
+    "value": 12
+  },
+  "correct": 0
+}

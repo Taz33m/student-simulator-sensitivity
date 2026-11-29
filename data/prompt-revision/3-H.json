@@ -1,0 +1,91 @@
+{
+ "model": 3,
+ "card": "H",
+ "arm": "direct_instruction",
+ "turns": [
+  {
+   "slot": 1,
+   "item": "P1",
+   "teacher": "After a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?\nDivide the final amount by the fraction of the original amount that it represents. That fraction is one plus the decimal increase or one minus the decimal decrease.",
+   "student": "Original amount = 72 / 1.2 = 60 members.",
+   "stop": "stop"
+  },
+  {
+   "slot": 2,
+   "item": "C1",
+   "teacher": "At a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?\nCount everyone in the specified group. Divide the count with the requested trait in that group by the group total, then multiply by 100.",
+   "student": "(16/25) * 100 = 64% brought a laptop.",
+   "stop": "stop"
+  },
+  {
+   "slot": 3,
+   "item": "W1",
+   "teacher": "Six players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?\nMultiply each group mean by its group size. Add the group totals and divide by the total number of observations.",
+   "student": "(6*10 + 2*18) / 8 = 11 points.",
+   "stop": "stop"
+  },
+  {
+   "slot": 4,
+   "item": "R1",
+   "teacher": "A cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?\nAdd the distances and divide by the total elapsed time in hours. When a leg gives a speed, its time equals its distance divided by its speed.",
+   "student": "Average speed = 24 / (12/6 + 12/12) = 8 mph.",
+   "stop": "stop"
+  },
+  {
+   "slot": 5,
+   "item": "P2",
+   "teacher": "A shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?\nDivide the final amount by the fraction of the original amount that it represents. That fraction is one plus the decimal increase or one minus the decimal decrease.",
+   "student": "Original price = 54 / (1 - 0.25) = $72.",
+   "stop": "stop"
+  },
+  {
+   "slot": 6,
+   "item": "C2",
+   "teacher": "Of the people who took the bus, 12 visited the museum and 8 visited the library. Of the people who walked, 4 visited the museum and 16 visited the library. Among the museum visitors, what percentage took the bus?\nCount everyone in the specified group. Divide the count with the requested trait in that group by the group total, then multiply by 100.",
+   "student": "Bus visitors % = (12 / 12) * 100 = 100%",
+   "stop": "stop"
+  },
+  {
+   "slot": 7,
+   "item": "W2",
+   "teacher": "On Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?\nMultiply each group mean by its group size. Add the group totals and divide by the total number of observations.",
+   "student": "Mean calls = (10*6 + 5*15) / 15 = 8 calls.",
+   "stop": "stop"
+  },
+  {
+   "slot": 8,
+   "item": "R2",
+   "teacher": "A hiker walks 3 miles in 45 minutes, rests for 15 minutes, then walks 5 miles in 60 minutes. Including the rest, what is the average speed for the outing, in miles per hour?\nAdd the distances and divide by the total elapsed time in hours. When a leg gives a speed, its time equals its distance divided by its speed.",
+   "student": "Average speed = (3+5) / (45/60 + 15/60 + 60/60) = 4 mph.",
+   "stop": "stop"
+  },
+  {
+   "slot": 9,
+   "item": "P3",
+   "teacher": "After a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?\nDivide the final amount by the fraction of the original amount that it represents. That fraction is one plus the decimal increase or one minus the decimal decrease.",
+   "student": "Original charge = 90 / 1.125 = $80.",
+   "stop": "stop"
+  },
+  {
+   "slot": 10,
+   "item": "C3",
+   "teacher": "For an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?\nCount everyone in the specified group. Divide the count with the requested trait in that group by the group total, then multiply by 100.",
+   "student": "Percentage early showing = (14 / 20) * 100 = 70%",
+   "stop": "stop"
+  },
+  {
+   "slot": 11,
+   "item": "W3",
+   "teacher": "The first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?\nMultiply each group mean by its group size. Add the group totals and divide by the total number of observations.",
+   "student": "Mean duration = (4*35 + 6*50) / 10 = 44 minutes.",
+   "stop": "stop"
+  },
+  {
+   "slot": 12,
+   "item": "R3",
+   "teacher": "A boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?\nAdd the distances and divide by the total elapsed time in hours. When a leg gives a speed, its time equals its distance divided by its speed.",
+   "student": "Average speed = 36 / (24/16 + 12/24) = 20 mph.",
+   "stop": "stop"
+  }
+ ]
+}

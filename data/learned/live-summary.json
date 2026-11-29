@@ -1,0 +1,86 @@
+[
+ {
+  "card": "L",
+  "arm": "practice",
+  "variant": "original",
+  "post_correct": 0,
+  "check_correct": 0
+ },
+ {
+  "card": "L",
+  "arm": "practice",
+  "variant": "fitted",
+  "post_correct": 0,
+  "check_correct": 0
+ },
+ {
+  "card": "L",
+  "arm": "adaptive",
+  "variant": "original",
+  "post_correct": 0,
+  "check_correct": 0
+ },
+ {
+  "card": "L",
+  "arm": "adaptive",
+  "variant": "fitted",
+  "post_correct": 0,
+  "check_correct": 0
+ },
+ {
+  "card": "M",
+  "arm": "practice",
+  "variant": "original",
+  "post_correct": 1,
+  "check_correct": 0
+ },
+ {
+  "card": "M",
+  "arm": "practice",
+  "variant": "fitted",
+  "post_correct": 1,
+  "check_correct": 0
+ },
+ {
+  "card": "M",
+  "arm": "adaptive",
+  "variant": "original",
+  "post_correct": 1,
+  "check_correct": 0
+ },
+ {
+  "card": "M",
+  "arm": "adaptive",
+  "variant": "fitted",
+  "post_correct": 1,
+  "check_correct": 0
+ },
+ {
+  "card": "H",
+  "arm": "practice",
+  "variant": "original",
+  "post_correct": 1,
+  "check_correct": 0
+ },
+ {
+  "card": "H",
+  "arm": "practice",
+  "variant": "fitted",
+  "post_correct": 1,
+  "check_correct": 0
+ },
+ {
+  "card": "H",
+  "arm": "adaptive",
+  "variant": "original",
+  "post_correct": 1,
+  "check_correct": 1
+ },
+ {
+  "card": "H",
+  "arm": "adaptive",
+  "variant": "fitted",
+  "post_correct": 1,
+  "check_correct": 1
+ }
+]

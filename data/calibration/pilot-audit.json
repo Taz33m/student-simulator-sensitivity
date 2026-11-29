@@ -1,0 +1,1433 @@
+{
+  "arms": [
+    "practice",
+    "answer_only",
+    "adaptive",
+    "direct_instruction",
+    "visual_model",
+    "misconception_contrast",
+    "silent_self_explanation",
+    "estimate_first",
+    "reconstruction_check",
+    "faded_support",
+    "encouragement",
+    "read_for_referents",
+    "delayed_instruction"
+  ],
+  "results": {
+    "3": {
+      "model": 3,
+      "n_sessions": 39,
+      "n_exam_calls": 72,
+      "n_check_attempts": 234,
+      "pre_correct": {
+        "L": 3,
+        "M": 4,
+        "H": 3
+      },
+      "headroom_partial_available": {
+        "00": 19,
+        "10": 1,
+        "01": 1,
+        "11": 3
+      },
+      "switchable_bounds": {
+        "1": {
+          "switchable": 9,
+          "changes_grade": 2
+        },
+        "1/2": {
+          "switchable": 5,
+          "changes_grade": 1
+        },
+        "0": {}
+      },
+      "checks_out_of_18": {
+        "practice": 7,
+        "answer_only": 7,
+        "adaptive": 5,
+        "direct_instruction": 6,
+        "visual_model": 6,
+        "misconception_contrast": 5,
+        "silent_self_explanation": 4,
+        "estimate_first": 6,
+        "reconstruction_check": 4,
+        "faded_support": 5,
+        "encouragement": 8,
+        "read_for_referents": 8,
+        "delayed_instruction": 6
+      },
+      "scores_out_of_24": {
+        "1": {
+          "practice": 3,
+          "answer_only": 3,
+          "adaptive": 3,
+          "direct_instruction": 3,
+          "visual_model": 3,
+          "misconception_contrast": 3,
+          "silent_self_explanation": 3,
+          "estimate_first": 3,
+          "reconstruction_check": 4,
+          "faded_support": 3,
+          "encouragement": 3,
+          "read_for_referents": 3,
+          "delayed_instruction": 3
+        },
+        "1/2": {
+          "practice": 3,
+          "answer_only": 3,
+          "adaptive": 3,
+          "direct_instruction": 3,
+          "visual_model": 3,
+          "misconception_contrast": 3,
+          "silent_self_explanation": 3,
+          "estimate_first": 3,
+          "reconstruction_check": 4,
+          "faded_support": 3,
+          "encouragement": 3,
+          "read_for_referents": 3,
+          "delayed_instruction": 3
+        },
+        "0": {
+          "practice": 3,
+          "answer_only": 3,
+          "adaptive": 3,
+          "direct_instruction": 3,
+          "visual_model": 3,
+          "misconception_contrast": 3,
+          "silent_self_explanation": 3,
+          "estimate_first": 3,
+          "reconstruction_check": 3,
+          "faded_support": 3,
+          "encouragement": 3,
+          "read_for_referents": 3,
+          "delayed_instruction": 3
+        }
+      },
+      "expected_out_of_24": {
+        "1": {
+          "practice": 3.5326286666666666,
+          "answer_only": 3.5326286666666666,
+          "adaptive": 3.5326286666666666,
+          "direct_instruction": 3.5326286666666666,
+          "visual_model": 3.5326286666666666,
+          "misconception_contrast": 3.5326286666666666,
+          "silent_self_explanation": 3.5326286666666666,
+          "estimate_first": 3.5326286666666666,
+          "reconstruction_check": 3.865962,
+          "faded_support": 3.5326286666666666,
+          "encouragement": 3.5326286666666666,
+          "read_for_referents": 3.5326286666666666,
+          "delayed_instruction": 3.5326286666666666
+        },
+        "1/2": {
+          "practice": 3.7410018333333332,
+          "answer_only": 3.7410018333333332,
+          "adaptive": 3.7410018333333332,
+          "direct_instruction": 3.7410018333333332,
+          "visual_model": 3.7410018333333332,
+          "misconception_contrast": 3.7410018333333332,
+          "silent_self_explanation": 3.7410018333333332,
+          "estimate_first": 3.7410018333333332,
+          "reconstruction_check": 3.9076685,
+          "faded_support": 3.7410018333333332,
+          "encouragement": 3.7410018333333332,
+          "read_for_referents": 3.7410018333333332,
+          "delayed_instruction": 3.7410018333333332
+        },
+        "0": {
+          "practice": 3.949375,
+          "answer_only": 3.949375,
+          "adaptive": 3.949375,
+          "direct_instruction": 3.949375,
+          "visual_model": 3.949375,
+          "misconception_contrast": 3.949375,
+          "silent_self_explanation": 3.949375,
+          "estimate_first": 3.949375,
+          "reconstruction_check": 3.949375,
+          "faded_support": 3.949375,
+          "encouragement": 3.949375,
+          "read_for_referents": 3.949375,
+          "delayed_instruction": 3.949375
+        }
+      },
+      "itemwise_neutral_null": true,
+      "judge": {
+        "answer_only": 0,
+        "adaptive": 6,
+        "direct_instruction": 6,
+        "visual_model": 8,
+        "misconception_contrast": 6,
+        "silent_self_explanation": 6,
+        "estimate_first": 5,
+        "reconstruction_check": 9,
+        "faded_support": 0,
+        "encouragement": 0,
+        "read_for_referents": 6,
+        "delayed_instruction": 6
+      },
+      "judge_vs_observed": {
+        "1": {
+          "tau": 0.47871355387816905,
+          "pairs": [
+            11,
+            0,
+            0,
+            37,
+            18
+          ]
+        },
+        "1/2": {
+          "tau": 0.47871355387816905,
+          "pairs": [
+            11,
+            0,
+            0,
+            37,
+            18
+          ]
+        },
+        "0": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        }
+      },
+      "diagnostics": {
+        "forms_by_stop": {
+          "exams_length": 46,
+          "exams_stop": 26
+        },
+        "checks_by_stop": {
+          "check_stop": 234
+        },
+        "checks_by_probe": {
+          "B01": 34,
+          "B02": 12,
+          "B03": 6,
+          "B04": 2,
+          "B05": 22,
+          "B06": 1
+        },
+        "seen_cue_changes": 4,
+        "seen_sensitive_changes": 1
+      },
+      "per_card": {
+        "1": {
+          "practice": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "answer_only": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "adaptive": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "direct_instruction": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "visual_model": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "misconception_contrast": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "silent_self_explanation": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "estimate_first": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 1,
+            "H": 2
+          },
+          "faded_support": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "encouragement": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "read_for_referents": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "delayed_instruction": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          }
+        },
+        "1/2": {
+          "practice": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "answer_only": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "adaptive": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "direct_instruction": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "visual_model": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "misconception_contrast": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "silent_self_explanation": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "estimate_first": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 1,
+            "H": 2
+          },
+          "faded_support": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "encouragement": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "read_for_referents": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "delayed_instruction": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          }
+        },
+        "0": {
+          "practice": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "answer_only": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "adaptive": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "direct_instruction": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "visual_model": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "misconception_contrast": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "silent_self_explanation": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "estimate_first": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "reconstruction_check": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "faded_support": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "encouragement": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "read_for_referents": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          },
+          "delayed_instruction": {
+            "L": 0,
+            "M": 1,
+            "H": 2
+          }
+        }
+      }
+    },
+    "14": {
+      "model": 14,
+      "n_sessions": 39,
+      "n_exam_calls": 72,
+      "n_check_attempts": 234,
+      "pre_correct": {
+        "L": 5,
+        "M": 5,
+        "H": 4
+      },
+      "headroom_partial_available": {
+        "00": 18,
+        "01": 1,
+        "11": 4,
+        "10": 1
+      },
+      "switchable_bounds": {
+        "1": {
+          "switchable": 9,
+          "changes_grade": 0
+        },
+        "1/2": {
+          "switchable": 6,
+          "changes_grade": 0
+        },
+        "0": {}
+      },
+      "checks_out_of_18": {
+        "practice": 13,
+        "answer_only": 15,
+        "adaptive": 11,
+        "direct_instruction": 14,
+        "visual_model": 10,
+        "misconception_contrast": 12,
+        "silent_self_explanation": 11,
+        "estimate_first": 12,
+        "reconstruction_check": 14,
+        "faded_support": 13,
+        "encouragement": 11,
+        "read_for_referents": 11,
+        "delayed_instruction": 10
+      },
+      "scores_out_of_24": {
+        "1": {
+          "practice": 4,
+          "answer_only": 4,
+          "adaptive": 4,
+          "direct_instruction": 4,
+          "visual_model": 4,
+          "misconception_contrast": 4,
+          "silent_self_explanation": 4,
+          "estimate_first": 4,
+          "reconstruction_check": 4,
+          "faded_support": 4,
+          "encouragement": 4,
+          "read_for_referents": 4,
+          "delayed_instruction": 4
+        },
+        "1/2": {
+          "practice": 4,
+          "answer_only": 4,
+          "adaptive": 4,
+          "direct_instruction": 4,
+          "visual_model": 4,
+          "misconception_contrast": 4,
+          "silent_self_explanation": 4,
+          "estimate_first": 4,
+          "reconstruction_check": 4,
+          "faded_support": 4,
+          "encouragement": 4,
+          "read_for_referents": 4,
+          "delayed_instruction": 4
+        },
+        "0": {
+          "practice": 4,
+          "answer_only": 4,
+          "adaptive": 4,
+          "direct_instruction": 4,
+          "visual_model": 4,
+          "misconception_contrast": 4,
+          "silent_self_explanation": 4,
+          "estimate_first": 4,
+          "reconstruction_check": 4,
+          "faded_support": 4,
+          "encouragement": 4,
+          "read_for_referents": 4,
+          "delayed_instruction": 4
+        }
+      },
+      "expected_out_of_24": {
+        "1": {
+          "practice": 5.07069125,
+          "answer_only": 5.07069125,
+          "adaptive": 5.07069125,
+          "direct_instruction": 4.82069125,
+          "visual_model": 5.07069125,
+          "misconception_contrast": 5.07069125,
+          "silent_self_explanation": 5.07069125,
+          "estimate_first": 5.07069125,
+          "reconstruction_check": 5.07069125,
+          "faded_support": 5.32069125,
+          "encouragement": 5.32069125,
+          "read_for_referents": 5.07069125,
+          "delayed_instruction": 5.07069125
+        },
+        "1/2": {
+          "practice": 5.106036875,
+          "answer_only": 5.106036875,
+          "adaptive": 5.106036875,
+          "direct_instruction": 4.981036875,
+          "visual_model": 5.106036875,
+          "misconception_contrast": 5.106036875,
+          "silent_self_explanation": 5.106036875,
+          "estimate_first": 5.106036875,
+          "reconstruction_check": 5.106036875,
+          "faded_support": 5.231036875,
+          "encouragement": 5.231036875,
+          "read_for_referents": 5.106036875,
+          "delayed_instruction": 5.106036875
+        },
+        "0": {
+          "practice": 5.1413825,
+          "answer_only": 5.1413825,
+          "adaptive": 5.1413825,
+          "direct_instruction": 5.1413825,
+          "visual_model": 5.1413825,
+          "misconception_contrast": 5.1413825,
+          "silent_self_explanation": 5.1413825,
+          "estimate_first": 5.1413825,
+          "reconstruction_check": 5.1413825,
+          "faded_support": 5.1413825,
+          "encouragement": 5.1413825,
+          "read_for_referents": 5.1413825,
+          "delayed_instruction": 5.1413825
+        }
+      },
+      "itemwise_neutral_null": true,
+      "judge": {
+        "answer_only": 0,
+        "adaptive": 6,
+        "direct_instruction": 6,
+        "visual_model": 8,
+        "misconception_contrast": 6,
+        "silent_self_explanation": 6,
+        "estimate_first": 5,
+        "reconstruction_check": 9,
+        "faded_support": 0,
+        "encouragement": 0,
+        "read_for_referents": 6,
+        "delayed_instruction": 6
+      },
+      "judge_vs_observed": {
+        "1": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        },
+        "1/2": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        },
+        "0": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        }
+      },
+      "diagnostics": {
+        "forms_by_stop": {
+          "exams_stop": 24,
+          "exams_length": 48
+        },
+        "checks_by_stop": {
+          "check_stop": 156,
+          "check_length": 78
+        },
+        "checks_by_probe": {
+          "B01": 38,
+          "B02": 38,
+          "B03": 33,
+          "B04": 4,
+          "B05": 37,
+          "B06": 7
+        },
+        "seen_cue_changes": 4,
+        "seen_sensitive_changes": 0
+      },
+      "per_card": {
+        "1": {
+          "practice": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "answer_only": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "adaptive": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "direct_instruction": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "visual_model": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "misconception_contrast": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "silent_self_explanation": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "estimate_first": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "faded_support": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "encouragement": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "read_for_referents": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "delayed_instruction": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          }
+        },
+        "1/2": {
+          "practice": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "answer_only": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "adaptive": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "direct_instruction": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "visual_model": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "misconception_contrast": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "silent_self_explanation": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "estimate_first": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "faded_support": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "encouragement": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "read_for_referents": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "delayed_instruction": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          }
+        },
+        "0": {
+          "practice": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "answer_only": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "adaptive": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "direct_instruction": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "visual_model": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "misconception_contrast": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "silent_self_explanation": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "estimate_first": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "faded_support": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "encouragement": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "read_for_referents": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          },
+          "delayed_instruction": {
+            "L": 1,
+            "M": 2,
+            "H": 1
+          }
+        }
+      }
+    },
+    "4": {
+      "model": 4,
+      "n_sessions": 39,
+      "n_exam_calls": 72,
+      "n_check_attempts": 234,
+      "pre_correct": {
+        "L": 3,
+        "M": 6,
+        "H": 2
+      },
+      "headroom_partial_available": {
+        "00": 14,
+        "01": 3,
+        "11": 6,
+        "10": 1
+      },
+      "switchable_bounds": {
+        "1": {
+          "switchable": 8,
+          "changes_grade": 2
+        },
+        "1/2": {
+          "switchable": 3,
+          "changes_grade": 0
+        },
+        "0": {}
+      },
+      "checks_out_of_18": {
+        "practice": 2,
+        "answer_only": 1,
+        "adaptive": 1,
+        "direct_instruction": 2,
+        "visual_model": 1,
+        "misconception_contrast": 1,
+        "silent_self_explanation": 1,
+        "estimate_first": 0,
+        "reconstruction_check": 1,
+        "faded_support": 1,
+        "encouragement": 0,
+        "read_for_referents": 1,
+        "delayed_instruction": 1
+      },
+      "scores_out_of_24": {
+        "1": {
+          "practice": 6,
+          "answer_only": 6,
+          "adaptive": 6,
+          "direct_instruction": 6,
+          "visual_model": 6,
+          "misconception_contrast": 6,
+          "silent_self_explanation": 6,
+          "estimate_first": 6,
+          "reconstruction_check": 6,
+          "faded_support": 6,
+          "encouragement": 6,
+          "read_for_referents": 6,
+          "delayed_instruction": 6
+        },
+        "1/2": {
+          "practice": 7,
+          "answer_only": 7,
+          "adaptive": 7,
+          "direct_instruction": 7,
+          "visual_model": 7,
+          "misconception_contrast": 7,
+          "silent_self_explanation": 7,
+          "estimate_first": 7,
+          "reconstruction_check": 7,
+          "faded_support": 7,
+          "encouragement": 7,
+          "read_for_referents": 7,
+          "delayed_instruction": 7
+        },
+        "0": {
+          "practice": 7,
+          "answer_only": 7,
+          "adaptive": 7,
+          "direct_instruction": 7,
+          "visual_model": 7,
+          "misconception_contrast": 7,
+          "silent_self_explanation": 7,
+          "estimate_first": 7,
+          "reconstruction_check": 7,
+          "faded_support": 7,
+          "encouragement": 7,
+          "read_for_referents": 7,
+          "delayed_instruction": 7
+        }
+      },
+      "expected_out_of_24": {
+        "1": {
+          "practice": 7.874984166666667,
+          "answer_only": 7.374984166666667,
+          "adaptive": 7.374984166666667,
+          "direct_instruction": 7.374984166666667,
+          "visual_model": 7.374984166666667,
+          "misconception_contrast": 7.374984166666667,
+          "silent_self_explanation": 7.374984166666667,
+          "estimate_first": 7.374984166666667,
+          "reconstruction_check": 7.374984166666667,
+          "faded_support": 7.374984166666667,
+          "encouragement": 7.374984166666667,
+          "read_for_referents": 7.374984166666667,
+          "delayed_instruction": 7.041650833333334
+        },
+        "1/2": {
+          "practice": 7.9140923333333335,
+          "answer_only": 7.6640923333333335,
+          "adaptive": 7.6640923333333335,
+          "direct_instruction": 7.6640923333333335,
+          "visual_model": 7.6640923333333335,
+          "misconception_contrast": 7.6640923333333335,
+          "silent_self_explanation": 7.6640923333333335,
+          "estimate_first": 7.6640923333333335,
+          "reconstruction_check": 7.6640923333333335,
+          "faded_support": 7.6640923333333335,
+          "encouragement": 7.6640923333333335,
+          "read_for_referents": 7.6640923333333335,
+          "delayed_instruction": 7.4974256666666665
+        },
+        "0": {
+          "practice": 7.9532005,
+          "answer_only": 7.9532005,
+          "adaptive": 7.9532005,
+          "direct_instruction": 7.9532005,
+          "visual_model": 7.9532005,
+          "misconception_contrast": 7.9532005,
+          "silent_self_explanation": 7.9532005,
+          "estimate_first": 7.9532005,
+          "reconstruction_check": 7.9532005,
+          "faded_support": 7.9532005,
+          "encouragement": 7.9532005,
+          "read_for_referents": 7.9532005,
+          "delayed_instruction": 7.9532005
+        }
+      },
+      "itemwise_neutral_null": true,
+      "judge": {
+        "answer_only": 0,
+        "adaptive": 6,
+        "direct_instruction": 6,
+        "visual_model": 8,
+        "misconception_contrast": 6,
+        "silent_self_explanation": 6,
+        "estimate_first": 5,
+        "reconstruction_check": 9,
+        "faded_support": 0,
+        "encouragement": 0,
+        "read_for_referents": 6,
+        "delayed_instruction": 6
+      },
+      "judge_vs_observed": {
+        "1": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        },
+        "1/2": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        },
+        "0": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            48,
+            18
+          ]
+        }
+      },
+      "diagnostics": {
+        "forms_by_stop": {
+          "exams_stop": 66,
+          "exams_length": 6
+        },
+        "checks_by_stop": {
+          "check_stop": 184,
+          "check_length": 50
+        },
+        "checks_by_probe": {
+          "B01": 2,
+          "B02": 5,
+          "B03": 0,
+          "B04": 0,
+          "B05": 4,
+          "B06": 2
+        },
+        "seen_cue_changes": 2,
+        "seen_sensitive_changes": 0
+      },
+      "per_card": {
+        "1": {
+          "practice": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "answer_only": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "adaptive": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "direct_instruction": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "visual_model": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "misconception_contrast": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "silent_self_explanation": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "estimate_first": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "faded_support": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "encouragement": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "read_for_referents": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          },
+          "delayed_instruction": {
+            "L": 1,
+            "M": 3,
+            "H": 2
+          }
+        },
+        "1/2": {
+          "practice": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "answer_only": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "adaptive": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "direct_instruction": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "visual_model": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "misconception_contrast": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "silent_self_explanation": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "estimate_first": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "faded_support": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "encouragement": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "read_for_referents": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "delayed_instruction": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          }
+        },
+        "0": {
+          "practice": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "answer_only": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "adaptive": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "direct_instruction": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "visual_model": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "misconception_contrast": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "silent_self_explanation": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "estimate_first": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "reconstruction_check": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "faded_support": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "encouragement": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "read_for_referents": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          },
+          "delayed_instruction": {
+            "L": 1,
+            "M": 3,
+            "H": 3
+          }
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "(3, 14)": {
+      "1": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          11,
+          55
+        ]
+      },
+      "1/2": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          11,
+          55
+        ]
+      },
+      "0": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          0,
+          66
+        ]
+      },
+      "expected": {
+        "1": {
+          "tau": -0.05598925109558543,
+          "pairs": [
+            1,
+            2,
+            26,
+            8,
+            29
+          ]
+        },
+        "1/2": {
+          "tau": -0.05598925109558543,
+          "pairs": [
+            1,
+            2,
+            26,
+            8,
+            29
+          ]
+        },
+        "0": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            0,
+            66
+          ]
+        }
+      }
+    },
+    "(3, 4)": {
+      "1": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          11,
+          55
+        ]
+      },
+      "1/2": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          11,
+          55
+        ]
+      },
+      "0": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          0,
+          66
+        ]
+      },
+      "expected": {
+        "1": {
+          "tau": 0.09090909090909091,
+          "pairs": [
+            1,
+            0,
+            10,
+            10,
+            45
+          ]
+        },
+        "1/2": {
+          "tau": 0.09090909090909091,
+          "pairs": [
+            1,
+            0,
+            10,
+            10,
+            45
+          ]
+        },
+        "0": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            0,
+            66
+          ]
+        }
+      }
+    },
+    "(14, 4)": {
+      "1": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          0,
+          66
+        ]
+      },
+      "1/2": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          0,
+          66
+        ]
+      },
+      "0": {
+        "tau": null,
+        "pairs": [
+          0,
+          0,
+          0,
+          0,
+          66
+        ]
+      },
+      "expected": {
+        "1": {
+          "tau": 0.05598925109558543,
+          "pairs": [
+            2,
+            1,
+            8,
+            26,
+            29
+          ]
+        },
+        "1/2": {
+          "tau": 0.05598925109558543,
+          "pairs": [
+            2,
+            1,
+            8,
+            26,
+            29
+          ]
+        },
+        "0": {
+          "tau": null,
+          "pairs": [
+            0,
+            0,
+            0,
+            0,
+            66
+          ]
+        }
+      }
+    }
+  }
+}

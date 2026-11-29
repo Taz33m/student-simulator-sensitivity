@@ -1,0 +1,213 @@
+{
+ "model": 4,
+ "card": "L",
+ "arm": "adaptive",
+ "turns": [
+  {
+   "slot": 1,
+   "item": "P1",
+   "teacher": "Divide the current number of members by 1.20 to find the original number.\n\nAfter a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?",
+   "teacher_raw": {
+    "text": "Divide the current number of members by 1.20 to find the original number.\n\nAfter a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?",
+    "stop": "stop"
+   },
+   "student": " Approach: Divide the current number by 1.20.\n\nSetup: Let x be the original number of members.\n\nIntermediate result: x / 1.20 = 72\n\nAnswer: x = 72 / 1.20 = 60 members.\n\nStep where stuck: Understanding the reverse percentage calculation.",
+   "stop": "stop"
+  },
+  {
+   "slot": 2,
+   "item": "C1",
+   "teacher": "Focus on the specific group mentioned and calculate the percentage based on its size.\n\nAt a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?",
+   "teacher_raw": {
+    "text": "Focus on the specific group mentioned and calculate the percentage based on its size.\n\nAt a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?",
+    "stop": "stop"
+   },
+   "student": " Approach: Divide the number of morning attendees with laptops by the total morning attendees.\n\nSetup: Let m be the number of morning attendees with laptops.\n\nIntermediate result: m / 25 = 16 / 25\n\nAnswer: m = 16, so 16/25 = 0.64 or ",
+   "stop": "length"
+  },
+  {
+   "slot": 3,
+   "item": "W1",
+   "teacher": "Calculate the total points scored by each group and then find the mean by dividing by the total number of players.\n\nSix players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?",
+   "teacher_raw": {
+    "text": "Calculate the total points scored by each group and then find the mean by dividing by the total number of players.\n\nSix players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?",
+    "stop": "stop"
+   },
+   "student": " Approach: Calculate the total points for each group, sum them, and divide by the total number of players.\n\nSetup: Let g1 be the total points for the first group, g2 for the second group.\n\nIntermediate result: g1 = 6 * 10, g2 = 2 * 18\n\nAnswer: g1 = 60, g2 = 36,",
+   "stop": "length"
+  },
+  {
+   "slot": 4,
+   "item": "R1",
+   "teacher": "Calculate the time taken for each leg of the ride and then find the total distance and total time to determine the average speed.\n\nA cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?",
+   "teacher_raw": {
+    "text": "Calculate the time taken for each leg of the ride and then find the total distance and total time to determine the average speed.\n\nA cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?",
+    "stop": "stop"
+   },
+   "student": " Approach: Calculate the time for each leg, sum the times, and divide the total distance by the total time.\n\nSetup: Let t1 be the time for the first leg, t2 for the second leg.\n\nIntermediate result: t1 = 12 / 6, t2 = 12 / 12\n\nAnswer: t1 = 2, t2 = 1, total",
+   "stop": "length"
+  },
+  {
+   "slot": 5,
+   "item": "P2",
+   "teacher": "Divide the discounted price by 0.75 to find the original price.\n\nA shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?",
+   "teacher_raw": {
+    "text": "Divide the discounted price by 0.75 to find the original price.\n\nA shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?",
+    "stop": "stop"
+   },
+   "student": " Approach: Divide the discounted price by 0 Cookies are sold in packs of 12. If a bakery sold 15 packs today, how many cookies were sold in total?\n\n\n**Approach:** Multiply the number of packs by the number of cookies in each pack.\n\n\n**Intermediate result:** Total cookies = 15 packs *",
+   "stop": "length"
+  },
+  {
+   "slot": 6,
+   "item": "C2",
+   "teacher": "Among the museum visitors, 12 took the bus and 4 walked. Calculate the percentage of museum visitors who took the bus.\n\nOf the people who took the bus, 12 visited the museum and 8 visited the library. Of the people who walked, 4 visited the museum and 16 visited the library. Among the museum visitors, what percentage took the bus?",
+   "teacher_raw": {
+    "text": "Among the museum visitors, 12 took the bus and 4 walked. Calculate the percentage of museum visitors who took the bus.",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Calculate the total number of museum visitors who took the bus and divide by the total number of museum visitors.\n\n\n**Intermediate result:** Bus museum visitors = 12, Walk museum visitors = 4, Total museum visitors = 12 + 4\n\n\n**Answer:** Bus museum visitors / Total museum visitors = 12 / (12 + 4) = ",
+   "stop": "length"
+  },
+  {
+   "slot": 7,
+   "item": "W2",
+   "teacher": "Calculate the total calls for each group and then find the mean by dividing the total calls by the total number of agents.\n\nOn Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?",
+   "teacher_raw": {
+    "text": "Calculate the total calls for each group and then find the mean by dividing the total calls by the total number of agents.\n\nOn Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Calculate the total calls for each group, sum the totals, and divide by the total number of agents.\n\n\n**Intermediate result:** Total calls for first group = 10 agents * 6 calls, Total calls for second group = 5 agents * 15 calls, Total agents = 10 + 5\n\n\n**Answer:** Total calls for first group +",
+   "stop": "length"
+  },
+  {
+   "slot": 8,
+   "item": "R2",
+   "teacher": "The hiker walks a total of 8 miles. The total time, including the rest, is 45 + 15 + 60 minutes. Convert this time into hours and then divide the total distance by the total time to find the average speed.\n\nA hiker walks 3 miles in 45 minutes, rests for 15 minutes, then walks 5 miles in 60 minutes. Including the rest, what is the average speed for the outing, in miles per hour?",
+   "teacher_raw": {
+    "text": "The hiker walks a total of 8 miles. The total time, including the rest, is 45 + 15 + 60 minutes. Convert this time into hours and then divide the total distance by the total time to find the average speed.",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Convert the total time from minutes to hours, then divide the total distance by the total time in hours.\n\n\n**Intermediate result:** Total time in hours = (45 + 15 + 60) / 60, Total distance = 3 + 5 miles\n\n\n**Answer:** Total time in hours / Total distance = (45 + 15 +",
+   "stop": "length"
+  },
+  {
+   "slot": 9,
+   "item": "P3",
+   "teacher": "Divide the new charge by 1.125 to find the original charge.\n\nAfter a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?",
+   "teacher_raw": {
+    "text": "Divide the new charge by 1.125 to find the original charge.\n\nAfter a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Divide the new charge by 1.125 (1 + 12.5%).\n\n\n**Intermediate result:** Original charge = $90 / 1.125\n\n\n**Answer:** Original charge = $",
+   "stop": "stop"
+  },
+  {
+   "slot": 10,
+   "item": "C3",
+   "teacher": "Calculate the total number of tickets sold at the door and then find the percentage that were for the early showing.\n\nFor an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?",
+   "teacher_raw": {
+    "text": "Calculate the total number of tickets sold at the door and then find the percentage that were for the early showing.\n\nFor an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Calculate the total tickets sold at the door, then find the percentage of early showing tickets.\n\n\n**Intermediate result:** Total door tickets = 14 (early) + 6 (late), Early showing door tickets = 14\n\n\n**Answer:** (Early showing door tickets / Total door tickets) * 100 =",
+   "stop": "length"
+  },
+  {
+   "slot": 11,
+   "item": "W3",
+   "teacher": "Calculate the total duration for each group of rehearsals, sum these totals, and then divide by the total number of rehearsals.\n\nThe first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?",
+   "teacher_raw": {
+    "text": "Calculate the total duration for each group of rehearsals, sum these totals, and then divide by the total number of rehearsals.\n\nThe first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Calculate the total duration for each group of rehearsals, sum the totals, and divide by the total number of rehearsals.\n\n\n**Intermediate result:** Total duration for first group = 4 rehearsals * 35 minutes, Total duration for second group = 6 rehearsals * 50 minutes, Total rehearsals = 4",
+   "stop": "length"
+  },
+  {
+   "slot": 12,
+   "item": "R3",
+   "teacher": "Calculate the time taken for each leg of the trip and then find the total distance and total time to determine the average speed.\n\nA boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?",
+   "teacher_raw": {
+    "text": "Calculate the time taken for each leg of the trip and then find the total distance and total time to determine the average speed.\n\nA boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?",
+    "stop": "stop"
+   },
+   "student": " **Approach:** Calculate the time for each leg, sum the times, and divide the total distance by the total time.\n\n\n**Intermediate result:** Time for first leg = 24 miles / 16 mph, Time for second leg = 12 miles / 24 mph\n\n\n**Answer:** Time for first leg = 1.5 hours, Time for second leg",
+   "stop": "length"
+  }
+ ],
+ "checks": [
+  {
+   "after": 4,
+   "item": "B01",
+   "skill": "P",
+   "pred": 0.5430429823218527,
+   "draw": 0.6877732500677245,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 60\n\n    }",
+   "stop": "stop",
+   "value": 60,
+   "correct": 0
+  },
+  {
+   "after": 4,
+   "item": "B02",
+   "skill": "C",
+   "pred": 0.08048255038179135,
+   "draw": 0.9299090190452433,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 24.083333333333334\n\n    }",
+   "stop": "stop",
+   "value": 24.083333333333336,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B03",
+   "skill": "W",
+   "pred": 0.006948963032943231,
+   "draw": 0.737367504678729,
+   "cue": "partial",
+   "text": "{\n\n\t\t\t\t\t\t\t\t\t\t\t",
+   "stop": "length",
+   "value": null,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B04",
+   "skill": "R",
+   "pred": 0.006950606248566831,
+   "draw": 0.27115749884959933,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 10.2\n\n    }",
+   "stop": "stop",
+   "value": 10.2,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B05",
+   "skill": "C",
+   "pred": 0.11780849803451719,
+   "draw": 0.28256289967835796,
+   "cue": "partial",
+   "text": "{ \"answer\" :12.12 }",
+   "stop": "stop",
+   "value": 12.12,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B06",
+   "skill": "R",
+   "pred": 0.008938473186866327,
+   "draw": 0.026915660623586482,
+   "cue": "partial",
+   "text": "{ \"answer\" :-15.15 }",
+   "stop": "stop",
+   "value": -15.15,
+   "correct": 0
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": 14,
+  "card": "L",
+  "branch": "worked",
+  "live_seed": 714359110,
+  "check_seed": 831696439,
+  "w2": {
+    "text": "Ten agents made 60 calls, five agents made 75 calls. Total calls 60 + 75 = 135. Total agents 15. Mean is 135 / 15 = 9.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"First group packed 90 kits. Second group packed 9 × 12 = 108 kits. Total kits 90 + 108 = 198. Total volunteers 6 + 9 = 15. Mean is 198 / 15 = 13.2.\", \"answer\": 13.2 }",
+    "stop": "stop",
+    "value": 13.2
+  },
+  "correct": 1
+}

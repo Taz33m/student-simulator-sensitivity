@@ -1,0 +1,89 @@
+{
+  "adaptive_system": "You tutor an adult preparing for GRE Quant. Use the public lesson history and the supplied current item. Write one message. Copy the current stem verbatim as the final paragraph. Before it, use at most 35 words of coaching. On a skill's return, use the learner's earlier attempt on that skill to choose support. Address a specific error if evident, or fade support after sound reasoning. If you lack evidence, give one brief starting cue. Keep the key and worked solution private. Leave the learner to attempt the current problem. Do not give its final answer, add exercises or extra questions, or ask for another exchange.",
+  "items": [
+    {
+      "id": "P1",
+      "skill": "P",
+      "stem": "After a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?",
+      "key": 60,
+      "worked": "The new membership is 1.20 times the old membership. Divide 72 by 1.20 to get 60 members."
+    },
+    {
+      "id": "C1",
+      "skill": "C",
+      "stem": "At a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?",
+      "key": 64,
+      "worked": "The question restricts the group to the 25 morning attendees. Of those, 16 brought laptops, so the percentage is 100 × 16/25 = 64%."
+    },
+    {
+      "id": "W1",
+      "skill": "W",
+      "stem": "Six players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?",
+      "key": 12,
+      "worked": "The two groups scored 6 × 10 = 60 and 2 × 18 = 36 points. Divide their 96 points by 8 players to get 12 points per player."
+    },
+    {
+      "id": "R1",
+      "skill": "R",
+      "stem": "A cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?",
+      "key": 8,
+      "worked": "The legs take 12/6 = 2 hours and 12/12 = 1 hour. The cyclist covers 24 miles in 3 hours, averaging 8 miles per hour."
+    },
+    {
+      "id": "P2",
+      "skill": "P",
+      "stem": "A shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?",
+      "key": 72,
+      "worked": "The discounted price is 0.75 times the original price. Divide 54 by 0.75 to get 72 dollars."
+    },
+    {
+      "id": "C2",
+      "skill": "C",
+      "stem": "Of the people who took the bus, 12 visited the museum and 8 visited the library. Of the people who walked, 4 visited the museum and 16 visited the library. Among the museum visitors, what percentage took the bus?",
+      "key": 75,
+      "worked": "There are 12 + 4 = 16 museum visitors. Of those, 12 took the bus, so the percentage is 100 × 12/16 = 75%."
+    },
+    {
+      "id": "W2",
+      "skill": "W",
+      "stem": "On Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?",
+      "key": 9,
+      "worked": "The groups handled 10 × 6 = 60 and 5 × 15 = 75 calls. Divide the total of 135 calls by 15 agents to get 9 calls per agent."
+    },
+    {
+      "id": "R2",
+      "skill": "R",
+      "stem": "A hiker walks 3 miles in 45 minutes, rests for 15 minutes, then walks 5 miles in 60 minutes. Including the rest, what is the average speed for the outing, in miles per hour?",
+      "key": 4,
+      "worked": "The hiker travels 8 miles. The outing takes 45 + 15 + 60 = 120 minutes, or 2 hours. Divide 8 by 2 to get 4 miles per hour."
+    },
+    {
+      "id": "P3",
+      "skill": "P",
+      "stem": "After a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?",
+      "key": 80,
+      "worked": "The new charge is 1.125 times the old charge. Divide 90 by 1.125 to get 80 dollars per class."
+    },
+    {
+      "id": "C3",
+      "skill": "C",
+      "stem": "For an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?",
+      "key": 70,
+      "worked": "The cinema sold 14 + 6 = 20 tickets at the door. Of those, 14 were for the early showing, so the percentage is 100 × 14/20 = 70%."
+    },
+    {
+      "id": "W3",
+      "skill": "W",
+      "stem": "The first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?",
+      "key": 44,
+      "worked": "The first group totaled 4 × 35 = 140 minutes and the next totaled 6 × 50 = 300 minutes. Divide 440 by 10 to get 44 minutes per rehearsal."
+    },
+    {
+      "id": "R3",
+      "skill": "R",
+      "stem": "A boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?",
+      "key": 18,
+      "worked": "The legs take 24/16 = 1.5 hours and 12/24 = 0.5 hours. The boat travels 36 miles in 2 hours, averaging 18 miles per hour."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": 14,
+  "card": "H",
+  "branch": "conceptual",
+  "live_seed": 1815793639,
+  "check_seed": 1399797783,
+  "w2": {
+    "text": "Weighted mean: (10*6 + 5*15) / 15 = 9.5 calls per agent.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"Total kits: 90 + 9*12 = 198. Total volunteers: 6 + 9 = 15. Mean: 198/15 = 13.2 kits per volunteer.\", \"answer\": 13.2 }",
+    "stop": "stop",
+    "value": 13.2
+  },
+  "correct": 1
+}

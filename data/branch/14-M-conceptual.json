@@ -1,0 +1,17 @@
+{
+  "model": 14,
+  "card": "M",
+  "branch": "conceptual",
+  "live_seed": 239016114,
+  "check_seed": 1334462571,
+  "w2": {
+    "text": "I'll find the total calls for each group and then the overall mean. Ten agents at 6 calls each is 60 calls. Five agents at 15 calls each is 75 calls. Combined total is 135 calls for 15 agents. Mean is 135/15 = 9 calls per agent.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"First group packed 90 kits. Second group packed 9 * 12 = 108 kits. Total kits is 90 + 108 = 198. Total volunteers is 6 + 9 = 15. Mean is 198 / 15 = 13.2 kits per volunteer.\", \"answer\": 13.2 }",
+    "stop": "stop",
+    "value": 13.2
+  },
+  "correct": 1
+}

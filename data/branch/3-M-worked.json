@@ -1,0 +1,17 @@
+{
+  "model": 3,
+  "card": "M",
+  "branch": "worked",
+  "live_seed": 239016114,
+  "check_seed": 1334462571,
+  "w2": {
+    "text": "10 × 6 + 5 × 15 = 135 calls total. 135 / 15 = 9 calls avg.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"wor\", \"answer\": 11 }",
+    "stop": "stop",
+    "value": 11
+  },
+  "correct": 0
+}

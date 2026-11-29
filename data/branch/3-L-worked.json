@@ -1,0 +1,17 @@
+{
+  "model": 3,
+  "card": "L",
+  "branch": "worked",
+  "live_seed": 714359110,
+  "check_seed": 831696439,
+  "w2": {
+    "text": "5 agents at 15 calls each add 5 × 15 = 75 calls. Total 135 calls. Mean: 135/15 = 9 calls.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"6 volunteers at 90 kits = 540 kits. 9 at 12 = 108 kits. Total 648 kits. Mean: 648/15 = 43.2 kits.\", \"answer\": 43.2 }",
+    "stop": "stop",
+    "value": 43.2
+  },
+  "correct": 0
+}

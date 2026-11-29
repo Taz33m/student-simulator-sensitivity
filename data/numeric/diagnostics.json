@@ -1,0 +1,53 @@
+{
+  "3": {
+    "precorr": 13,
+    "preL": 4,
+    "lesson": 39,
+    "checkcorr": 3,
+    "checkinvalid": 9,
+    "cutlive": 0,
+    "cutcheck": 0,
+    "blanklive": 0,
+    "diff": 0,
+    "better": 0,
+    "worse": 0,
+    "partial": 3,
+    "available": 3,
+    "preM": 5,
+    "preH": 4
+  },
+  "14": {
+    "precorr": 17,
+    "preL": 5,
+    "lesson": 39,
+    "checkcorr": 117,
+    "checkinvalid": 0,
+    "cutlive": 180,
+    "cutcheck": 0,
+    "blanklive": 0,
+    "diff": 6,
+    "better": 4,
+    "worse": 2,
+    "partial": 6,
+    "available": 8,
+    "preM": 6,
+    "preH": 6
+  },
+  "4": {
+    "precorr": 5,
+    "preL": 2,
+    "lesson": 39,
+    "checkcorr": 3,
+    "checkinvalid": 29,
+    "cutlive": 214,
+    "cutcheck": 31,
+    "blanklive": 0,
+    "diff": 2,
+    "better": 2,
+    "worse": 0,
+    "partial": 1,
+    "available": 3,
+    "preM": 1,
+    "preH": 2
+  }
+}

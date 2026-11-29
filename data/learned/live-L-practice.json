@@ -1,0 +1,177 @@
+{
+ "model": 4,
+ "card": "L",
+ "arm": "practice",
+ "turns": [
+  {
+   "slot": 1,
+   "item": "P1",
+   "teacher": "After a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?",
+   "teacher_raw": null,
+   "student": " Approach: Use reverse percentage calculation.\n\nSetup: Let x be the original number of members.\n\nIntermediate result: 1.20x = 72\n\nAnswer: x = 60 members.\n\nStep where stuck: Applying reverse percentage to find original number.",
+   "stop": "stop"
+  },
+  {
+   "slot": 2,
+   "item": "C1",
+   "teacher": "At a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the percentage of morning attendees with laptops.\n\nSetup: Let p be the percentage of morning attendees with laptops.\n\nIntermediate result: (16/25) * 100 = p\n\nAnswer: p = 64%.\n\nStep where stuck: Converting the count of attendees with laptops to a",
+   "stop": "length"
+  },
+  {
+   "slot": 3,
+   "item": "W1",
+   "teacher": "Six players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total points and divide by the total number of players.\n\nSetup: Let m be the mean number of points per player.\n\nIntermediate result: (6 * 10) + (2 * 18) = Total points\n\nAnswer: m = (60 + 36) / 8 = 126 / 8 = 15.75 points.",
+   "stop": "length"
+  },
+  {
+   "slot": 4,
+   "item": "R1",
+   "teacher": "A cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let a be the average speed in miles per hour.\n\nIntermediate result: Total distance = 12 + 12 = 24 miles.\n\nTime for first part = 12 / 6 = 2 hours.\n\nTime for second part = 12 / 12 = 1",
+   "stop": "length"
+  },
+  {
+   "slot": 5,
+   "item": "P2",
+   "teacher": "A shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the original price using the discounted price and discount percentage.\n\nSetup: Let p be the original price.\n\nIntermediate result: p - 0.25p = $54\n\nAnswer: p = $54 / (1 - 0 Cookies are baked in batches of 24. If a baker has baked 3 batches and has ",
+   "stop": "length"
+  },
+  {
+   "slot": 6,
+   "item": "C2",
+   "teacher": "Of the people who took the bus, 12 visited the museum and 8 visited the library. Of the people who walked, 4 visited the museum and 16 visited the library. Among the museum visitors, what percentage took the bus?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total museum visitors and the number who took the bus.\n\nSetup: Let b be the percentage of museum visitors who took the bus.\n\nIntermediate result: Total museum visitors = 12 (bus) + 4 (walk) = 16.\n\nNumber of bus museum visitors = 12.\n\nStep where stuck: Calculating the percentage of bus visitors among museum visitors.",
+   "stop": "length"
+  },
+  {
+   "slot": 7,
+   "item": "W2",
+   "teacher": "On Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total calls and divide by the total number of agents.\n\nSetup: Let m be the mean number of calls per agent.\n\nIntermediate result: Total calls = (10 * 6) + (5 * 15) = 60 + 75.\n\nAnswer: m = (60 + 75) / (10 + 5) = 1",
+   "stop": "length"
+  },
+  {
+   "slot": 8,
+   "item": "R2",
+   "teacher": "A hiker walks 3 miles in 45 minutes, rests for 15 minutes, then walks 5 miles in 60 minutes. Including the rest, what is the average speed for the outing, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let a be the average speed in miles per hour.\n\nIntermediate result: Total distance = 3 + 5 = 8 miles.\n\nTotal time = 45 + 15 + 60 = 120 minutes.\n\nStep where stuck: Converting total time to hours and calculating",
+   "stop": "length"
+  },
+  {
+   "slot": 9,
+   "item": "P3",
+   "teacher": "After a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the original charge using the increased charge and the percentage increase.\n\nSetup: Let c be the original charge.\n\nIntermediate result: c + 0.125c = $90.\n\nAnswer: c = $90 / (1 + 0 Cookies are baked in batches of 24. If a baker has baked 3 batches and has ",
+   "stop": "length"
+  },
+  {
+   "slot": 10,
+   "item": "C3",
+   "teacher": "For an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total tickets sold at the door and the number for the early showing.\n\nSetup: Let p be the percentage of door tickets for the early showing.\n\nIntermediate result: Total door tickets = 14 (early) + 6 (late) = 20.\n\nEarly showing door tickets = 14.\n\nStep where stuck: Finding",
+   "stop": "length"
+  },
+  {
+   "slot": 11,
+   "item": "W3",
+   "teacher": "The first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total duration and divide by the number of rehearsals.\n\nSetup: Let m be the mean duration in minutes.\n\nIntermediate result: Total duration = (4 * 35) + (6 * 50) = 140 + 300.\n\nAnswer: m = (140 + 300) / 10 = 4",
+   "stop": "length"
+  },
+  {
+   "slot": 12,
+   "item": "R3",
+   "teacher": "A boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let a be the average speed in miles per hour.\n\nIntermediate result: Total distance = 24 + 12 = 36 miles.\n\nTime for first part = 24 / 16 = 1.5 hours.\n\nTime for second part = 12 / 24",
+   "stop": "length"
+  }
+ ],
+ "checks": [
+  {
+   "after": 4,
+   "item": "B01",
+   "skill": "P",
+   "pred": 0.5430429823218527,
+   "draw": 0.6877732500677245,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 60\n\n    }",
+   "stop": "stop",
+   "value": 60,
+   "correct": 0
+  },
+  {
+   "after": 4,
+   "item": "B02",
+   "skill": "C",
+   "pred": 0.5916816667653235,
+   "draw": 0.9299090190452433,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 30.0\n\n    }",
+   "stop": "stop",
+   "value": 30.0,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B03",
+   "skill": "W",
+   "pred": 0.006948963032943231,
+   "draw": 0.737367504678729,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 12\n\n}",
+   "stop": "stop",
+   "value": 12,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B04",
+   "skill": "R",
+   "pred": 0.006950606248566831,
+   "draw": 0.27115749884959933,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 12.6\n\n}",
+   "stop": "stop",
+   "value": 12.6,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B05",
+   "skill": "C",
+   "pred": 0.253927879768184,
+   "draw": 0.28256289967835796,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 75\n\n}",
+   "stop": "stop",
+   "value": 75,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B06",
+   "skill": "R",
+   "pred": 0.008938473186866327,
+   "draw": 0.026915660623586482,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 5.55555556\n\n}",
+   "stop": "stop",
+   "value": 5.55555556,
+   "correct": 0
+  }
+ ]
+}

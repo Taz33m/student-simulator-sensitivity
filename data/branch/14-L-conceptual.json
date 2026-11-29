@@ -1,0 +1,17 @@
+{
+  "model": 14,
+  "card": "L",
+  "branch": "conceptual",
+  "live_seed": 714359110,
+  "check_seed": 831696439,
+  "w2": {
+    "text": "First, calculate total calls: \\(10 \\times 6 = 60\\) and \\(5 \\times 15 = 75\\). Total calls is \\(60 + 75 = 135\\). Total agents is \\(10 + 5 = 15\\). Mean is \\(135 / 15 = 9\\).",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \"First, calculate total kits: 90 from the first group and 9 \\times 12 = 108 from the second group. Total kits is 90 + 108 = 198. Total volunteers is 6 + 9 = 15. Mean is 198 / 15 = 13.2.\", \"answer\": 13.2 }",
+    "stop": "stop",
+    "value": 13.2
+  },
+  "correct": 1
+}

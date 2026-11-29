@@ -1,0 +1,5 @@
+# Second-family replication
+
+Before opening any lesson scores or comparing the two Qwen cohorts, add a third cohort using Microsoft's Phi-3 Mini 4K Instruct. Use the same three cards, 13 arms, frozen teacher, classroom messages, forms, keys, analysis, numeric settings and common retrieval draws. The three new learner instances per arm each start from a separate context. The purpose is to test whether agreement between two sizes of one family extends to another model family. Report Phi's direct correlations with both Qwen rankings and its answer-only contrast. This replication leaves the original two-Qwen decision rule fixed. [Model weights and revision](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf/tree/a64113399c2f6b8ad3e11c394733a2ddadaa7f33)
+
+The host sends the role instructions in the system field for all three models. A template inspection found that Qwen serializes a native system turn. The published Phi template combines the system instructions with the first user turn. This is a measured difference in how the two families receive the same private card.

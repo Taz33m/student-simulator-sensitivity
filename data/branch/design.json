@@ -1,0 +1,10 @@
+{
+  "prefix": "I averaged 10 and 18 because they are the two averages. I got 14.",
+  "conceptual": "Averaging the two means gives each group one vote. Here each agent gets one vote, so the larger group carries more weight.",
+  "worked": "Averaging the two means gives each group one vote. Here ten agents averaging six calls contribute 10 × 6 = 60 calls.",
+  "primary": "For each card and model, compare correctness on one private unaided B03 after W2. Grade by frozen runner numeric tolerance. Count paired wins, losses and ties.",
+  "secondary": "Describe practice performance from the final numeric value endorsed in the public W2 response, also using the frozen numeric tolerance. If no final numeric estimate is endorsed or the endorsed estimate is ambiguous, count it as missing and score zero.",
+  "order": "W1 stem, fixed W1 learner prefix, W2 stem newline hint, generated learner reply; isolate this history for the B03 check. No check enters public history.",
+  "seed_policy": "Use seed('live',card_id,7) for W2 and seed('check',card_id,'B03') for the check. Share seeds across branches and models.",
+  "frozen_utc": "2026-11-29T22:52:26.553792+00:00"
+}

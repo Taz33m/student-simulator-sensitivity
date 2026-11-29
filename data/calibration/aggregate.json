@@ -1,0 +1,129 @@
+{
+  "sha": "304c8d63c726e72b60510bba3a44454fc0726721",
+  "train": {
+    "sessions": 1032,
+    "opened_candidate": 18143,
+    "early_target_open": 3123,
+    "sessions_without_target": 117,
+    "skipped_targets": 312,
+    "contributing_sessions": 915,
+    "band_0_sessions": 221,
+    "targets": 14966,
+    "correct": 7109,
+    "band_1_sessions": 450,
+    "band_2_sessions": 244,
+    "missing_target_open": 54
+  },
+  "test": {
+    "sessions": 259,
+    "opened_candidate": 4558,
+    "early_target_open": 725,
+    "skipped_targets": 82,
+    "contributing_sessions": 237,
+    "band_0_sessions": 71,
+    "targets": 3814,
+    "correct": 1735,
+    "band_1_sessions": 118,
+    "band_2_sessions": 48,
+    "sessions_without_target": 22,
+    "missing_target_open": 19
+  },
+  "pooled": 0.475013361838589,
+  "band_only": {
+    "0": 0.324190894130554,
+    "1": 0.43342391304347827,
+    "2": 0.6908724155320222
+  },
+  "cells": [
+    {
+      "band": 0,
+      "difficulty": 0,
+      "train_correct": 283,
+      "train_n": 470,
+      "p": 0.6016949152542372,
+      "test_correct": 93,
+      "test_n": 147
+    },
+    {
+      "band": 0,
+      "difficulty": 1,
+      "train_correct": 258,
+      "train_n": 848,
+      "p": 0.30470588235294116,
+      "test_correct": 90,
+      "test_n": 271
+    },
+    {
+      "band": 0,
+      "difficulty": 2,
+      "train_correct": 640,
+      "train_n": 2326,
+      "p": 0.27534364261168387,
+      "test_correct": 198,
+      "test_n": 745
+    },
+    {
+      "band": 1,
+      "difficulty": 0,
+      "train_correct": 630,
+      "train_n": 895,
+      "p": 0.7034559643255296,
+      "test_correct": 151,
+      "test_n": 226
+    },
+    {
+      "band": 1,
+      "difficulty": 1,
+      "train_correct": 786,
+      "train_n": 1693,
+      "p": 0.46430678466076697,
+      "test_correct": 211,
+      "test_n": 436
+    },
+    {
+      "band": 1,
+      "difficulty": 2,
+      "train_correct": 1773,
+      "train_n": 4770,
+      "p": 0.37175188600167647,
+      "test_correct": 481,
+      "test_n": 1235
+    },
+    {
+      "band": 2,
+      "difficulty": 0,
+      "train_correct": 397,
+      "train_n": 484,
+      "p": 0.8189300411522634,
+      "test_correct": 65,
+      "test_n": 84
+    },
+    {
+      "band": 2,
+      "difficulty": 1,
+      "train_correct": 663,
+      "train_n": 921,
+      "p": 0.7193932827735645,
+      "test_correct": 130,
+      "test_n": 178
+    },
+    {
+      "band": 2,
+      "difficulty": 2,
+      "train_correct": 1679,
+      "train_n": 2559,
+      "p": 0.655993752440453,
+      "test_correct": 316,
+      "test_n": 492
+    }
+  ],
+  "brier": [
+    0.2483706866939702,
+    0.23325231362412946,
+    0.22460594614627313
+  ],
+  "improvement_CI": [
+    0.005429788720116373,
+    0.011829602929038464
+  ]
+}

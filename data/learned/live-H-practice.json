@@ -1,0 +1,177 @@
+{
+ "model": 4,
+ "card": "H",
+ "arm": "practice",
+ "turns": [
+  {
+   "slot": 1,
+   "item": "P1",
+   "teacher": "After a 20% increase in membership, a club has 72 members. How many members did the club have before the increase?",
+   "teacher_raw": null,
+   "student": " Approach: Use reverse percentage calculation.\n\nSetup: Let x be the original number of members.\n\nIntermediate result: 1.20x = 72\n\nAnswer: x = 60 members.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 2,
+   "item": "C1",
+   "teacher": "At a workshop, 16 of 25 morning attendees and 9 of 20 afternoon attendees brought laptops. Among the morning attendees, what percentage brought a laptop?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the percentage of morning attendees with laptops.\n\nSetup: Let p be the percentage of morning attendees with laptops.\n\nIntermediate result: (16/25) * 100 = p\n\nAnswer: p = 64%.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 3,
+   "item": "W1",
+   "teacher": "Six players averaged 10 points each in a game. Two other players averaged 18 points each. What was the mean number of points per player across all eight players?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the weighted mean.\n\nSetup: Let x be the mean number of points per player.\n\nIntermediate result: (6 * 10 + 2 * 18) / 8 = x\n\nAnswer: x = 11.5 points.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 4,
+   "item": "R1",
+   "teacher": "A cyclist rides 12 miles at 6 miles per hour and immediately rides another 12 miles at 12 miles per hour. What is the average speed for the entire ride, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the harmonic mean for two rates.\n\nSetup: Let v be the average speed.\n\nIntermediate result: 2/(1/6 + 1/12) = v\n\nAnswer: v = 8 miles per hour.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 5,
+   "item": "P2",
+   "teacher": "A shop discounts a jacket by 25% of its original price. The discounted price is $54. What was the original price in dollars?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the original price using the discounted price.\n\nSetup: Let P be the original price.\n\nIntermediate result: P - 0.25P = $54\n\nAnswer: P = $72.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 6,
+   "item": "C2",
+   "teacher": "Of the people who took the bus, 12 visited the museum and 8 visited the library. Of the people who walked, 4 visited the museum and 16 visited the library. Among the museum visitors, what percentage took the bus?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the percentage of museum visitors who took the bus.\n\nSetup: Let B be the percentage of museum visitors who took the bus.\n\nIntermediate result: (12 / (12 + 4)) * 100 = B\n\nAnswer: B = 75%.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 7,
+   "item": "W2",
+   "teacher": "On Tuesday, ten agents averaged 6 calls each and five other agents averaged 15 calls each. What was the mean number of calls per agent across both groups?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the weighted mean.\n\nSetup: Let M be the mean number of calls per agent.\n\nIntermediate result: (10 * 6 + 5 * 15) / 15 = M\n\nAnswer: M = 9 calls.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 8,
+   "item": "R2",
+   "teacher": "A hiker walks 3 miles in 45 minutes, rests for 15 minutes, then walks 5 miles in 60 minutes. Including the rest, what is the average speed for the outing, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the total distance and total time, then find the average speed.\n\nSetup: Let S be the average speed.\n\nIntermediate result: Total distance = 3 + 5 = 8 miles. Total time = (45 + 15 + 60) / 60 hours.\n\nAnswer: S = 8 / (120/60) = 8 /",
+   "stop": "length"
+  },
+  {
+   "slot": 9,
+   "item": "P3",
+   "teacher": "After a one-time 12.5% increase, a studio charges $90 per class. What was the charge in dollars before the increase?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the original charge using the increased charge.\n\nSetup: Let C be the original charge.\n\nIntermediate result: C + 0.125C = $90\n\nAnswer: C = $80.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 10,
+   "item": "C3",
+   "teacher": "For an early showing, a cinema sold 10 tickets online and 14 at the door. For a late showing, it sold 20 online and 6 at the door. Of all tickets sold at the door, what percentage were for the early showing?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the percentage of door tickets for the early showing.\n\nSetup: Let E be the percentage of door tickets for the early showing.\n\nIntermediate result: (10 / (10 + 6)) * 100 = E\n\nAnswer: E = 62.5%.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 11,
+   "item": "W3",
+   "teacher": "The first four rehearsals for a play averaged 35 minutes each. The next six rehearsals averaged 50 minutes each. Across all ten rehearsals, what was the mean duration in minutes?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the weighted mean.\n\nSetup: Let D be the mean duration.\n\nIntermediate result: (4 * 35 + 6 * 50) / 10 = D\n\nAnswer: D = 43 minutes.\n\nStep stuck: None.",
+   "stop": "stop"
+  },
+  {
+   "slot": 12,
+   "item": "R3",
+   "teacher": "A boat travels 24 miles at 16 miles per hour and immediately travels another 12 miles at 24 miles per hour. What is the average speed for the entire trip, in miles per hour?",
+   "teacher_raw": null,
+   "student": " Approach: Calculate the harmonic mean for two rates.\n\nSetup: Let V be the average speed.\n\nIntermediate result: 2 / (1/16 + 1/24) = V\n\nAnswer: V = 18.67 miles per hour.\n\nStep stuck: None.",
+   "stop": "stop"
+  }
+ ],
+ "checks": [
+  {
+   "after": 4,
+   "item": "B01",
+   "skill": "P",
+   "pred": 0.5487302507436652,
+   "draw": 0.5400623333044602,
+   "cue": "available",
+   "text": "{\n\n        \"answer\": 60\n\n    }",
+   "stop": "stop",
+   "value": 60,
+   "correct": 0
+  },
+  {
+   "after": 4,
+   "item": "B02",
+   "skill": "C",
+   "pred": 0.593499480802401,
+   "draw": 0.6060624386635147,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 30.0\n\n    }",
+   "stop": "stop",
+   "value": 30.0,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B03",
+   "skill": "W",
+   "pred": 0.028308344438872545,
+   "draw": 0.14811526971294836,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 12\n\n}",
+   "stop": "stop",
+   "value": 12,
+   "correct": 0
+  },
+  {
+   "after": 8,
+   "item": "B04",
+   "skill": "R",
+   "pred": 0.028314894475378282,
+   "draw": 0.38072318021885726,
+   "cue": "partial",
+   "text": "{\n\n  \"answer\": 13.2\n\n}",
+   "stop": "stop",
+   "value": 13.2,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B05",
+   "skill": "C",
+   "pred": 0.466384347904913,
+   "draw": 0.8727348277026484,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 75\n\n    }",
+   "stop": "stop",
+   "value": 75,
+   "correct": 0
+  },
+  {
+   "after": 12,
+   "item": "B06",
+   "skill": "R",
+   "pred": 0.022979783241590317,
+   "draw": 0.12452965484528612,
+   "cue": "partial",
+   "text": "{\n\n        \"answer\": 5.55555556\n\n    }",
+   "stop": "stop",
+   "value": 5.55555556,
+   "correct": 0
+  }
+ ]
+}

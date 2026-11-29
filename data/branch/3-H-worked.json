@@ -1,0 +1,17 @@
+{
+  "model": 3,
+  "card": "H",
+  "branch": "worked",
+  "live_seed": 1815793639,
+  "check_seed": 1399797783,
+  "w2": {
+    "text": "10 × 6 + 5 × 15 = 135 calls total. 135 / 15 = 9 calls per agent.",
+    "stop": "stop"
+  },
+  "b03": {
+    "text": "{ \"work\": \">(90 + 9*12) / 15\", \"answer\": 12 }",
+    "stop": "stop",
+    "value": 12
+  },
+  "correct": 0
+}
